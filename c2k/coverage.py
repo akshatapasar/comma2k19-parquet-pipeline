@@ -36,9 +36,12 @@ _SEG = """
 seg AS (
   SELECT dongle_id, route, segment, coalesce(vehicle, 'unknown') AS vehicle,
          duration_s / 3600.0 AS hours,
-         CAST(floor((CAST(substr(route, 13, 2) AS INT) * 3600
-                   + CAST(substr(route, 16, 2) AS INT) * 60
-                   + CAST(substr(route, 19, 2) AS INT) + segment * 60) / 3600.0) AS INT) % 24 AS hr
+         CAST(floor((
+                    CAST(split_part(regexp_extract(route, '\d{4}-\d{2}-\d{2}--(\d{2}-\d{2}-\d{2})', 1), '-', 1) AS INT) * 3600
+                  + CAST(split_part(regexp_extract(route, '\d{4}-\d{2}-\d{2}--(\d{2}-\d{2}-\d{2})', 1), '-', 2) AS INT) * 60
+                  + CAST(split_part(regexp_extract(route, '\d{4}-\d{2}-\d{2}--(\d{2}-\d{2}-\d{2})', 1), '-', 3) AS INT)
+                  + segment * 60
+                ) / 3600.0) AS INT) % 24 AS hr
   FROM segments),
 seg_b AS (
   SELECT *, CASE WHEN hr < 6 THEN '00-06' WHEN hr < 12 THEN '06-12'
@@ -126,7 +129,8 @@ def _scope_sql() -> str:
 SELECT count(*) AS segments, round(coalesce(sum(duration_s), 0) / 3600.0, 4) AS driving_hours,
        count(DISTINCT coalesce(vehicle, 'unknown')) AS vehicles,
        count(DISTINCT dongle_id || route) AS routes,
-       min(substr(route, 1, 10)) AS first_route_date, max(substr(route, 1, 10)) AS last_route_date
+       min(nullif(regexp_extract(route, '([0-9]{{4}}-[0-9]{{2}}-[0-9]{{2}})', 1), '')) AS first_route_date,
+       max(nullif(regexp_extract(route, '([0-9]{{4}}-[0-9]{{2}}-[0-9]{{2}})', 1), '')) AS last_route_date
 FROM {MANIFEST}"""
 
 

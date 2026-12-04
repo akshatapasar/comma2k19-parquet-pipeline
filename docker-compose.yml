@@ -1,0 +1,35 @@
+﻿services:
+  s3:
+    image: rustfs/rustfs:latest
+    container_name: comma2k19-s3
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+    environment:
+      RUSTFS_ACCESS_KEY: lakehouseadmin
+      RUSTFS_SECRET_KEY: lakehouseadmin123
+      RUSTFS_VOLUMES: /data
+      RUSTFS_ADDRESS: ":9000"
+      RUSTFS_CONSOLE_ADDRESS: ":9001"
+      RUSTFS_CONSOLE_ENABLE: "true"
+    volumes:
+      - s3_data:/data
+
+  create-bucket:
+    image: amazon/aws-cli:latest
+    container_name: comma2k19-s3-init
+    depends_on:
+      - s3
+    environment:
+      AWS_ACCESS_KEY_ID: lakehouseadmin
+      AWS_SECRET_ACCESS_KEY: lakehouseadmin123
+      AWS_DEFAULT_REGION: us-east-1
+    entrypoint: >
+      /bin/sh -c "
+      until aws --endpoint-url http://s3:9000 s3 ls >/dev/null 2>&1; do sleep 1; done &&
+      aws --endpoint-url http://s3:9000 s3 mb s3://comma2k19-lake || true &&
+      aws --endpoint-url http://s3:9000 s3 ls
+      "
+
+volumes:
+  s3_data:
