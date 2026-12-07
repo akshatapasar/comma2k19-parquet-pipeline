@@ -1,45 +1,28 @@
 dongle_id,route,segment,event_type,t_start_s,t_end_s,duration_s,peak_value,peak_unit
-b0c9d2329ad1606b,2018-07-27--06-03-57,3,car_following,1.5,16.2,14.7,16.3,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,3,car_following,0.0,15.7,15.7,16.86,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-03-57,3,steering_rate_high,13.8,15.0,1.2,26.914,deg/s
 b0c9d2329ad1606b,2018-07-27--06-03-57,3,steering_rate_high,14.8,16.5,1.7,30.45,deg/s
-b0c9d2329ad1606b,2018-07-27--06-03-57,3,car_following,35.9,43.3,7.4,29.46,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-03-57,3,steering_rate_high,56.3,57.1,0.8,19.333,deg/s
 b0c9d2329ad1606b,2018-07-27--06-03-57,3,steering_rate_high,57.3,58.3,1.0,24.4,deg/s
-b0c9d2329ad1606b,2018-07-27--06-03-57,4,close_lead_caution,7.3,7.7,0.4,2.638,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,4,car_following,11.6,35.1,23.5,22.82,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,4,car_following,2.9,12.3,9.4,8.1,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,5,car_following,5.6,14.4,8.8,8.86,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-03-57,5,steering_rate_high,9.5,11.0,1.5,32.325,deg/s
-b0c9d2329ad1606b,2018-07-27--06-03-57,5,car_following,10.4,13.6,3.2,11.14,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,5,car_following,18.6,29.1,10.5,23.78,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,6,close_lead_caution,48.3,49.1,0.8,3.572,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,6,close_lead_caution,49.5,52.1,2.6,3.492,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,6,close_lead_caution,52.5,53.6,1.1,3.139,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,6,close_lead_caution,54.0,55.1,1.1,2.931,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,6,close_lead_caution,56.6,57.2,0.6,2.841,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,6,close_lead_caution,58.3,60.0,1.7,2.922,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,7,car_following,0.0,5.9,5.9,34.1,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,7,close_lead_caution,0.0,5.9,5.9,3.111,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,7,close_lead_caution,12.7,12.9,0.2,3.938,s (min TTC)
-b0c9d2329ad1606b,2018-07-27--06-03-57,7,car_following,17.6,48.0,30.4,24.38,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,7,car_following,48.9,60.0,11.1,18.22,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,8,car_following,0.0,19.3,19.3,37.66,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,8,car_following,39.0,60.0,21.0,37.86,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,9,car_following,0.0,11.4,11.4,27.02,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,10,car_following,10.9,26.1,15.2,16.7,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,10,car_following,46.4,50.9,4.5,21.94,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,5,car_following,16.1,20.4,4.3,19.42,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,7,car_following,44.6,60.0,15.4,20.06,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,11,car_following,12.5,43.6,31.1,13.06,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-03-57,11,steering_rate_high,14.5,15.2,0.7,18.472,deg/s
-b0c9d2329ad1606b,2018-07-27--06-03-57,11,car_following,25.0,30.3,5.3,48.66,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-03-57,11,car_following,33.7,60.0,26.3,23.3,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,11,car_following,47.1,54.3,7.2,39.26,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-03-57,11,steering_rate_high,47.5,48.6,1.1,22.344,deg/s
 b0c9d2329ad1606b,2018-07-27--06-03-57,11,steering_rate_high,49.0,49.9,0.9,17.825,deg/s
-b0c9d2329ad1606b,2018-07-27--06-50-48,7,car_following,0.0,18.0,18.0,29.38,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-03-57,11,car_following,56.3,60.0,3.7,39.58,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-50-48,7,car_following,0.0,10.9,10.9,39.18,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-50-48,7,steering_rate_high,10.5,11.5,1.0,18.978,deg/s
-b0c9d2329ad1606b,2018-07-27--06-50-48,7,car_following,19.6,30.9,11.3,30.38,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-50-48,7,car_following,13.4,24.3,10.9,21.26,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-50-48,7,steering_rate_high,35.5,36.2,0.7,15.531,deg/s
-b0c9d2329ad1606b,2018-07-27--06-50-48,7,car_following,42.8,60.0,17.2,46.46,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-50-48,8,car_following,0.0,15.1,15.1,30.62,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-50-48,9,car_following,22.2,31.7,9.5,56.66,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-50-48,9,car_following,50.3,60.0,9.7,51.26,m (min range)
-b0c9d2329ad1606b,2018-07-27--06-50-48,10,car_following,0.0,37.0,37.0,42.58,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-50-48,7,car_following,39.2,46.3,7.1,48.5,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-50-48,8,car_following,28.2,32.1,3.9,36.18,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-50-48,9,car_following,50.3,57.6,7.3,52.74,m (min range)
+b0c9d2329ad1606b,2018-07-27--06-50-48,10,car_following,13.8,37.0,23.2,52.18,m (min range)
 b0c9d2329ad1606b,2018-07-27--06-50-48,12,steering_rate_high,26.8,27.5,0.7,15.2,deg/s
 b0c9d2329ad1606b,2018-07-27--06-50-48,13,steering_rate_high,51.9,52.7,0.8,21.013,deg/s
 b0c9d2329ad1606b,2018-07-27--06-50-48,14,steering_rate_high,7.7,8.4,0.7,16.276,deg/s
@@ -55,26 +38,24 @@ b0c9d2329ad1606b,2018-07-29--11-17-20,4,steering_rate_high,4.6,6.9,2.3,53.25,deg
 b0c9d2329ad1606b,2018-07-29--11-17-20,4,steering_rate_high,11.6,12.3,0.7,17.152,deg/s
 b0c9d2329ad1606b,2018-07-29--11-17-20,4,steering_rate_high,12.9,13.7,0.8,16.146,deg/s
 b0c9d2329ad1606b,2018-07-29--11-17-20,4,steering_rate_high,31.9,32.9,1.0,24.894,deg/s
-b0c9d2329ad1606b,2018-07-29--11-17-20,4,car_following,36.6,41.6,5.0,9.06,m (min range)
+b0c9d2329ad1606b,2018-07-29--11-17-20,4,car_following,36.5,41.3,4.8,9.06,m (min range)
 b0c9d2329ad1606b,2018-07-29--11-17-20,4,steering_rate_high,40.4,44.1,3.7,124.6,deg/s
 b0c9d2329ad1606b,2018-07-29--11-17-20,4,steering_rate_high,45.3,48.2,2.9,86.15,deg/s
 b0c9d2329ad1606b,2018-07-29--11-17-20,4,steering_rate_high,48.1,49.8,1.7,40.975,deg/s
-b0c9d2329ad1606b,2018-07-29--11-17-20,5,car_following,22.4,28.1,5.7,33.02,m (min range)
-b0c9d2329ad1606b,2018-07-29--11-17-20,5,close_lead_caution,58.6,59.7,1.1,3.684,s (min TTC)
-b0c9d2329ad1606b,2018-07-29--11-17-20,6,car_following,0.0,60.0,60.0,22.18,m (min range)
-b0c9d2329ad1606b,2018-07-29--11-17-20,6,close_lead_caution,3.8,6.3,2.5,3.341,s (min TTC)
+b0c9d2329ad1606b,2018-07-29--11-17-20,4,car_following,48.5,60.0,11.5,24.9,m (min range)
+b0c9d2329ad1606b,2018-07-29--11-17-20,5,car_following,53.6,60.0,6.4,33.86,m (min range)
+b0c9d2329ad1606b,2018-07-29--11-17-20,6,car_following,0.0,23.4,23.4,25.18,m (min range)
 b0c9d2329ad1606b,2018-07-29--11-17-20,6,steering_rate_high,17.8,18.7,0.9,19.161,deg/s
-b0c9d2329ad1606b,2018-07-29--11-17-20,7,car_following,0.0,15.8,15.8,16.06,m (min range)
-b0c9d2329ad1606b,2018-07-29--11-17-20,7,car_following,43.5,52.3,8.8,35.7,m (min range)
-b0c9d2329ad1606b,2018-07-29--11-17-20,7,close_lead_caution,43.5,48.2,4.7,3.043,s (min TTC)
-b0c9d2329ad1606b,2018-07-29--12-02-42,27,car_following,0.0,18.7,18.7,11.7,m (min range)
+b0c9d2329ad1606b,2018-07-29--11-17-20,6,car_following,27.4,41.4,14.0,56.94,m (min range)
+b0c9d2329ad1606b,2018-07-29--11-17-20,6,car_following,42.4,45.6,3.2,48.34,m (min range)
+b0c9d2329ad1606b,2018-07-29--11-17-20,6,car_following,50.6,57.1,6.5,24.46,m (min range)
+b0c9d2329ad1606b,2018-07-29--12-02-42,27,car_following,0.0,33.4,33.4,11.7,m (min range)
 b0c9d2329ad1606b,2018-07-29--12-02-42,27,steering_rate_high,15.5,16.3,0.8,18.25,deg/s
-b0c9d2329ad1606b,2018-07-29--12-02-42,27,car_following,19.7,42.1,22.4,21.22,m (min range)
-b0c9d2329ad1606b,2018-07-29--12-02-42,27,close_lead_caution,22.6,23.9,1.3,2.757,s (min TTC)
-b0c9d2329ad1606b,2018-07-29--12-02-42,27,car_following,50.6,60.0,9.4,27.42,m (min range)
+b0c9d2329ad1606b,2018-07-29--12-02-42,27,car_following,49.3,60.0,10.7,27.42,m (min range)
 b0c9d2329ad1606b,2018-07-29--12-02-42,27,moderate_braking,58.5,60.0,1.5,2.186,m/s2 (decel)
-b0c9d2329ad1606b,2018-07-29--12-02-42,28,car_following,0.0,6.8,6.8,21.18,m (min range)
+b0c9d2329ad1606b,2018-07-29--12-02-42,28,car_following,0.0,9.5,9.5,15.3,m (min range)
 b0c9d2329ad1606b,2018-07-29--12-02-42,28,steering_rate_high,6.9,8.2,1.3,25.247,deg/s
+b0c9d2329ad1606b,2018-07-29--12-02-42,28,close_lead_caution,8.3,8.7,0.4,3.517,s (min TTC)
 b0c9d2329ad1606b,2018-07-29--12-02-42,28,moderate_braking,9.1,10.5,1.4,2.31,m/s2 (decel)
 b0c9d2329ad1606b,2018-07-29--12-02-42,28,steering_rate_high,10.9,11.9,1.0,24.939,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,28,steering_rate_high,12.1,15.2,3.1,80.517,deg/s
@@ -85,26 +66,21 @@ b0c9d2329ad1606b,2018-07-29--12-02-42,28,steering_rate_high,19.3,21.5,2.2,83.325
 b0c9d2329ad1606b,2018-07-29--12-02-42,28,steering_rate_high,21.4,26.2,4.8,174.892,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,28,steering_rate_high,26.4,27.8,1.4,62.031,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,28,steering_rate_high,27.8,30.7,2.9,61.225,deg/s
-b0c9d2329ad1606b,2018-07-29--12-02-42,28,car_following,42.3,58.5,16.2,19.26,m (min range)
+b0c9d2329ad1606b,2018-07-29--12-02-42,29,car_following,10.2,23.7,13.5,9.34,m (min range)
 b0c9d2329ad1606b,2018-07-29--12-02-42,29,steering_rate_high,11.0,11.9,0.9,26.25,deg/s
-b0c9d2329ad1606b,2018-07-29--12-02-42,29,close_lead_caution,13.6,14.0,0.4,3.428,s (min TTC)
-b0c9d2329ad1606b,2018-07-29--12-02-42,29,car_following,16.8,31.1,14.3,28.7,m (min range)
-b0c9d2329ad1606b,2018-07-29--12-02-42,29,car_following,31.7,36.1,4.4,31.62,m (min range)
+b0c9d2329ad1606b,2018-07-29--12-02-42,29,car_following,26.1,37.7,11.6,12.22,m (min range)
 b0c9d2329ad1606b,2018-07-29--12-02-42,29,steering_rate_high,35.1,36.2,1.1,29.217,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,29,steering_rate_high,36.4,37.3,0.9,21.303,deg/s
+b0c9d2329ad1606b,2018-07-29--12-02-42,29,close_lead_caution,36.7,37.7,1.0,2.777,s (min TTC)
 b0c9d2329ad1606b,2018-07-29--12-02-42,29,steering_rate_high,37.1,39.5,2.4,70.272,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,29,steering_rate_high,40.1,41.5,1.4,24.55,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,29,steering_rate_high,43.1,43.9,0.8,19.731,deg/s
-b0c9d2329ad1606b,2018-07-29--12-02-42,29,car_following,46.7,52.8,6.1,14.58,m (min range)
-b0c9d2329ad1606b,2018-07-29--12-02-42,29,car_following,53.3,60.0,6.7,14.78,m (min range)
-b0c9d2329ad1606b,2018-07-29--12-02-42,30,car_following,0.0,3.7,3.7,35.26,m (min range)
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,3.7,7.2,3.5,96.45,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,7.2,11.8,4.6,121.744,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,16.5,24.6,8.1,196.553,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,24.9,29.9,5.0,189.867,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,30.1,37.1,7.0,353.15,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,37.4,42.7,5.3,290.317,deg/s
-b0c9d2329ad1606b,2018-07-29--12-02-42,30,car_following,38.6,41.6,3.0,9.3,m (min range)
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,42.5,44.3,1.8,49.572,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,45.9,49.3,3.4,370.75,deg/s
 b0c9d2329ad1606b,2018-07-29--12-02-42,30,steering_rate_high,50.9,55.4,4.5,204.808,deg/s
@@ -115,14 +91,14 @@ b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,27.0,27.9,0.9,18.383,
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,35.6,36.6,1.0,16.378,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,37.7,39.6,1.9,28.264,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,40.6,41.3,0.7,16.756,deg/s
-b0c9d2329ad1606b,2018-07-29--16-37-17,4,car_following,45.6,60.0,14.4,13.18,m (min range)
+b0c9d2329ad1606b,2018-07-29--16-37-17,4,car_following,43.6,49.5,5.9,6.54,m (min range)
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,45.8,46.8,1.0,26.364,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,47.1,48.2,1.1,21.861,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,48.7,50.4,1.7,40.586,deg/s
+b0c9d2329ad1606b,2018-07-29--16-37-17,4,car_following,51.0,60.0,9.0,14.38,m (min range)
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,52.3,53.5,1.2,22.6,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,4,steering_rate_high,54.8,55.9,1.1,34.847,deg/s
-b0c9d2329ad1606b,2018-07-29--16-37-17,5,car_following,0.0,8.2,8.2,19.02,m (min range)
-b0c9d2329ad1606b,2018-07-29--16-37-17,5,car_following,9.8,13.1,3.3,29.78,m (min range)
+b0c9d2329ad1606b,2018-07-29--16-37-17,5,car_following,0.0,10.5,10.5,19.02,m (min range)
 b0c9d2329ad1606b,2018-07-29--16-37-17,5,steering_rate_high,13.5,14.6,1.1,24.947,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,5,steering_rate_high,14.6,17.9,3.3,102.803,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,5,steering_rate_high,17.7,19.5,1.8,23.5,deg/s
@@ -132,94 +108,58 @@ b0c9d2329ad1606b,2018-07-29--16-37-17,5,steering_rate_high,27.2,27.9,0.7,15.739,
 b0c9d2329ad1606b,2018-07-29--16-37-17,5,steering_rate_high,54.6,55.4,0.8,17.35,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,5,steering_rate_high,56.6,57.3,0.7,16.122,deg/s
 b0c9d2329ad1606b,2018-07-29--16-37-17,5,steering_rate_high,59.3,60.1,0.8,20.578,deg/s
-b0c9d2329ad1606b,2018-07-30--13-03-07,14,car_following,0.0,21.1,21.1,44.42,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,14,car_following,33.7,39.5,5.8,42.98,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,14,car_following,0.0,20.4,20.4,44.42,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,14,car_following,50.8,60.0,9.2,8.14,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-03-07,14,steering_rate_high,52.6,53.5,0.9,22.35,deg/s
-b0c9d2329ad1606b,2018-07-30--13-03-07,14,car_following,55.2,60.0,4.8,18.54,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,15,car_following,0.0,12.0,12.0,16.98,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,15,car_following,12.6,27.3,14.7,16.62,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,15,car_following,27.9,55.0,27.1,11.5,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,16,car_following,27.8,43.7,15.9,16.78,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,16,car_following,52.1,60.0,7.9,41.78,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,16,close_lead_caution,53.6,54.1,0.5,3.673,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,17,close_lead_caution,4.4,5.5,1.1,3.716,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,17,car_following,8.7,15.1,6.4,35.1,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,17,close_lead_caution,30.1,30.8,0.7,2.483,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,17,car_following,31.3,34.6,3.3,12.42,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,17,close_lead_caution,31.3,34.6,3.3,2.075,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,17,car_following,35.3,39.8,4.5,17.38,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,17,car_following,45.3,52.2,6.9,33.86,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,18,car_following,0.0,48.5,48.5,11.18,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,18,close_lead_caution,4.1,4.5,0.4,2.932,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,18,close_lead_caution,5.9,7.9,2.0,2.196,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,20,car_following,6.0,21.1,15.1,20.74,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,20,car_following,21.7,60.0,38.3,13.1,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,20,close_lead_caution,41.0,41.4,0.4,2.743,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,21,car_following,0.0,12.7,12.7,22.3,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,21,car_following,23.0,29.3,6.3,14.82,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,21,close_lead_caution,25.5,25.9,0.4,2.147,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,21,car_following,33.1,36.4,3.3,36.22,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,15,car_following,0.0,6.7,6.7,39.66,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,15,car_following,21.1,51.6,30.5,20.78,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,16,car_following,31.1,60.0,28.9,18.74,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,17,car_following,0.0,3.7,3.7,47.98,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,17,car_following,6.4,19.1,12.7,18.78,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,18,car_following,11.8,29.0,17.2,18.3,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,18,car_following,29.5,54.2,24.7,24.14,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,20,car_following,20.7,27.4,6.7,11.38,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,20,car_following,27.9,36.1,8.2,23.5,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,21,car_following,8.6,26.2,17.6,22.3,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,21,car_following,34.5,60.0,25.5,22.82,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-03-07,21,moderate_braking,37.2,39.2,2.0,2.387,m/s2 (decel)
-b0c9d2329ad1606b,2018-07-30--13-03-07,21,car_following,37.7,60.0,22.3,22.82,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,22,car_following,0.0,13.9,13.9,23.46,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-03-07,22,close_lead_caution,12.7,13.9,1.2,2.732,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-03-07,22,car_following,18.9,34.9,16.0,42.14,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,22,car_following,0.0,10.5,10.5,23.46,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,22,car_following,14.5,34.4,19.9,42.14,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-03-07,22,steering_rate_high,34.6,35.3,0.7,16.1,deg/s
-b0c9d2329ad1606b,2018-07-30--13-03-07,22,car_following,35.5,38.9,3.4,44.78,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-03-07,22,steering_rate_high,35.8,36.7,0.9,19.85,deg/s
-b0c9d2329ad1606b,2018-07-30--13-03-07,22,car_following,42.9,60.0,17.1,26.54,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-03-07,22,car_following,49.3,56.4,7.1,26.54,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-03-07,22,steering_rate_high,49.8,51.0,1.2,17.375,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,6,car_following,0.0,29.7,29.7,23.9,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,6,car_following,0.0,16.5,16.5,30.22,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,6,steering_rate_high,15.0,15.7,0.7,17.567,deg/s
 b0c9d2329ad1606b,2018-07-30--13-44-30,6,steering_rate_high,16.5,17.4,0.9,16.558,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,6,car_following,30.5,45.1,14.6,22.5,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,7,car_following,52.1,60.0,7.9,49.54,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,8,car_following,0.0,16.7,16.7,49.42,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,8,car_following,20.1,32.5,12.4,47.18,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,8,car_following,35.5,53.9,18.4,9.98,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,9,car_following,28.3,32.5,4.2,30.62,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,9,car_following,50.3,60.0,9.7,10.86,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,9,close_lead_caution,50.3,50.8,0.5,2.309,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,10,car_following,0.0,27.2,27.2,11.1,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,10,close_lead_caution,0.6,1.4,0.8,3.343,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,10,close_lead_caution,4.3,5.8,1.5,2.978,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,10,close_lead_caution,23.2,23.5,0.3,3.358,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,10,car_following,28.4,33.4,5.0,14.5,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,10,car_following,34.7,60.0,25.3,13.1,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,6,car_following,17.5,55.9,38.4,10.02,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,7,car_following,50.3,60.0,9.7,49.54,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,8,car_following,0.0,10.5,10.5,49.42,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,8,car_following,13.2,16.7,3.5,57.9,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,8,car_following,20.1,52.3,32.2,9.98,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,9,car_following,47.3,60.0,12.7,12.46,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,10,car_following,0.0,28.1,28.1,15.1,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,10,car_following,33.8,60.0,26.2,9.34,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,10,steering_rate_high,44.5,45.3,0.8,16.975,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,car_following,0.0,60.0,60.0,9.34,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,11,car_following,0.0,60.0,60.0,9.66,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,11,steering_rate_high,15.4,16.4,1.0,22.8,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,16.2,17.4,1.2,3.417,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,20.1,20.3,0.2,3.947,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,22.8,23.4,0.6,3.196,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,24.4,25.0,0.6,3.216,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,27.1,27.3,0.2,3.852,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,28.6,29.3,0.7,3.685,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,29.9,30.4,0.5,3.399,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,11,close_lead_caution,33.0,33.3,0.3,2.937,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,12,car_following,0.0,25.0,25.0,17.94,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,12,car_following,0.0,24.6,24.6,24.78,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,12,moderate_braking,18.1,20.5,2.4,2.959,m/s2 (decel)
 b0c9d2329ad1606b,2018-07-30--13-44-30,12,steering_rate_high,22.1,23.0,0.9,23.089,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,12,car_following,25.8,60.0,34.2,6.74,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,12,close_lead_caution,32.2,32.4,0.2,3.903,s (min TTC)
+b0c9d2329ad1606b,2018-07-30--13-44-30,12,car_following,25.8,38.6,12.8,6.98,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,12,steering_rate_high,32.7,33.6,0.9,18.875,deg/s
+b0c9d2329ad1606b,2018-07-30--13-44-30,12,car_following,39.1,60.0,20.9,10.14,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,12,steering_rate_high,51.1,51.8,0.7,16.497,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,13,car_following,0.0,21.3,21.3,11.42,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,13,close_lead_caution,6.0,6.3,0.3,3.668,s (min TTC)
-b0c9d2329ad1606b,2018-07-30--13-44-30,13,car_following,22.7,43.1,20.4,11.18,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,13,car_following,43.5,60.0,16.5,10.86,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,14,car_following,0.0,14.0,14.0,11.42,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,14,car_following,15.9,21.3,5.4,10.34,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,13,car_following,0.0,20.9,20.9,11.42,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,14,car_following,14.9,27.0,12.1,9.34,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,14,steering_rate_high,15.9,16.8,0.9,23.122,deg/s
 b0c9d2329ad1606b,2018-07-30--13-44-30,14,steering_rate_high,16.8,17.5,0.7,15.9,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,14,car_following,21.7,30.8,9.1,13.74,m (min range)
 b0c9d2329ad1606b,2018-07-30--13-44-30,14,steering_rate_high,30.7,32.4,1.7,21.083,deg/s
 b0c9d2329ad1606b,2018-07-30--13-44-30,14,steering_rate_high,32.9,34.4,1.5,23.875,deg/s
-b0c9d2329ad1606b,2018-07-30--13-44-30,14,car_following,33.4,37.0,3.6,46.9,m (min range)
-b0c9d2329ad1606b,2018-07-30--13-44-30,15,car_following,0.0,57.1,57.1,16.46,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,14,car_following,54.4,60.0,5.6,29.7,m (min range)
+b0c9d2329ad1606b,2018-07-30--13-44-30,15,car_following,0.0,60.0,60.0,17.14,m (min range)
 b0c9d2329ad1606b,2018-07-31--20-50-28,5,moderate_braking,28.0,29.2,1.2,2.047,m/s2 (decel)
 b0c9d2329ad1606b,2018-07-31--20-50-28,5,moderate_braking,30.7,31.7,1.0,2.043,m/s2 (decel)
-b0c9d2329ad1606b,2018-07-31--20-50-28,5,car_following,42.2,47.2,5.0,51.9,m (min range)
 b0c9d2329ad1606b,2018-07-31--20-50-28,5,steering_rate_high,54.9,55.9,1.0,42.289,deg/s
 b0c9d2329ad1606b,2018-07-31--20-50-28,5,steering_rate_high,57.2,58.1,0.9,19.3,deg/s
 b0c9d2329ad1606b,2018-07-31--20-50-28,6,steering_rate_high,22.6,23.9,1.3,31.011,deg/s
@@ -230,163 +170,86 @@ b0c9d2329ad1606b,2018-07-31--20-50-28,7,steering_rate_high,27.6,28.3,0.7,16.392,
 b0c9d2329ad1606b,2018-07-31--20-50-28,7,steering_rate_high,28.1,28.9,0.8,16.644,deg/s
 b0c9d2329ad1606b,2018-07-31--20-50-28,7,steering_rate_high,29.1,29.9,0.8,18.631,deg/s
 b0c9d2329ad1606b,2018-07-31--20-50-28,7,steering_rate_high,36.0,36.7,0.7,15.947,deg/s
-b0c9d2329ad1606b,2018-07-31--20-50-28,7,car_following,52.9,60.0,7.1,46.34,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,8,car_following,0.0,4.0,4.0,45.78,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,8,car_following,19.6,23.8,4.2,22.06,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,8,car_following,33.2,45.0,11.8,19.98,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,8,car_following,46.0,52.9,6.9,22.14,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,8,car_following,54.4,60.0,5.6,24.94,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,9,car_following,0.0,16.9,16.9,21.5,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,9,close_lead_caution,12.0,15.6,3.6,3.559,s (min TTC)
-b0c9d2329ad1606b,2018-07-31--20-50-28,9,close_lead_caution,16.6,16.9,0.3,3.826,s (min TTC)
-b0c9d2329ad1606b,2018-07-31--20-50-28,9,close_lead_caution,52.3,53.3,1.0,3.485,s (min TTC)
-b0c9d2329ad1606b,2018-07-31--20-50-28,12,car_following,11.3,49.8,38.5,16.26,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,12,car_following,50.5,60.0,9.5,11.22,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,12,close_lead_caution,58.2,59.4,1.2,3.38,s (min TTC)
-b0c9d2329ad1606b,2018-07-31--20-50-28,13,car_following,0.0,18.8,18.8,37.06,m (min range)
-b0c9d2329ad1606b,2018-07-31--20-50-28,13,close_lead_caution,15.1,18.8,3.7,2.67,s (min TTC)
-b0c9d2329ad1606b,2018-08-01--21-13-49,5,car_following,0.0,13.8,13.8,25.74,m (min range)
-b0c9d2329ad1606b,2018-08-01--21-13-49,5,hard_braking,32.9,36.4,3.5,3.184,m/s2 (decel)
+b0c9d2329ad1606b,2018-07-31--20-50-28,8,car_following,5.5,9.4,3.9,46.02,m (min range)
+b0c9d2329ad1606b,2018-07-31--20-50-28,8,car_following,35.9,60.0,24.1,20.98,m (min range)
+b0c9d2329ad1606b,2018-07-31--20-50-28,9,car_following,0.0,13.8,13.8,24.14,m (min range)
+b0c9d2329ad1606b,2018-07-31--20-50-28,12,car_following,11.3,18.6,7.3,53.34,m (min range)
+b0c9d2329ad1606b,2018-08-01--21-13-49,5,car_following,0.0,13.6,13.6,26.18,m (min range)
+b0c9d2329ad1606b,2018-08-01--21-13-49,5,moderate_braking,32.9,36.4,3.5,3.184,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-01--21-13-49,5,moderate_braking,37.8,39.6,1.8,2.305,m/s2 (decel)
-b0c9d2329ad1606b,2018-08-01--21-13-49,5,car_following,39.9,44.5,4.6,7.86,m (min range)
+b0c9d2329ad1606b,2018-08-01--21-13-49,5,car_following,43.7,57.7,14.0,7.1,m (min range)
 b0c9d2329ad1606b,2018-08-01--21-13-49,5,steering_rate_high,44.7,45.7,1.0,22.686,deg/s
 b0c9d2329ad1606b,2018-08-01--21-13-49,5,steering_rate_high,46.6,47.3,0.7,15.725,deg/s
-b0c9d2329ad1606b,2018-08-01--21-13-49,5,car_following,53.6,59.9,6.3,24.82,m (min range)
-b0c9d2329ad1606b,2018-08-01--21-13-49,5,close_lead_caution,53.8,54.2,0.4,2.967,s (min TTC)
+b0c9d2329ad1606b,2018-08-01--21-13-49,6,car_following,9.3,13.7,4.4,35.26,m (min range)
 b0c9d2329ad1606b,2018-08-01--21-13-49,6,moderate_braking,10.8,12.7,1.9,2.141,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-01--21-13-49,6,moderate_braking,16.2,17.2,1.0,2.049,m/s2 (decel)
-b0c9d2329ad1606b,2018-08-01--21-13-49,6,car_following,18.6,60.0,41.4,20.14,m (min range)
-b0c9d2329ad1606b,2018-08-01--21-13-49,7,car_following,0.0,53.0,53.0,19.3,m (min range)
-b0c9d2329ad1606b,2018-08-01--21-13-49,8,car_following,9.4,14.3,4.9,56.7,m (min range)
-b0c9d2329ad1606b,2018-08-01--21-13-49,9,car_following,34.0,60.0,26.0,40.62,m (min range)
-b0c9d2329ad1606b,2018-08-01--21-13-49,9,close_lead_caution,41.6,46.6,5.0,3.516,s (min TTC)
-b0c9d2329ad1606b,2018-08-01--21-13-49,10,car_following,0.0,17.0,17.0,36.58,m (min range)
-b0c9d2329ad1606b,2018-08-01--21-13-49,10,close_lead_caution,13.0,17.0,4.0,3.231,s (min TTC)
+b0c9d2329ad1606b,2018-08-01--21-13-49,7,car_following,52.0,60.0,8.0,6.9,m (min range)
+b0c9d2329ad1606b,2018-08-01--21-13-49,8,car_following,0.6,5.3,4.7,23.62,m (min range)
+b0c9d2329ad1606b,2018-08-01--21-13-49,9,car_following,31.6,60.0,28.4,40.62,m (min range)
+b0c9d2329ad1606b,2018-08-01--21-13-49,10,car_following,0.0,4.9,4.9,50.46,m (min range)
 b0c9d2329ad1606b,2018-08-01--21-13-49,11,steering_rate_high,32.3,33.0,0.7,15.332,deg/s
 b0c9d2329ad1606b,2018-08-01--21-13-49,12,steering_rate_high,12.3,13.0,0.7,16.067,deg/s
 b0c9d2329ad1606b,2018-08-02--08-34-47,29,car_following,0.0,3.4,3.4,59.7,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,29,car_following,8.4,25.5,17.1,53.5,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,30,car_following,11.3,60.0,48.7,26.42,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,30,close_lead_caution,28.8,29.2,0.4,3.471,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,30,close_lead_caution,29.5,30.8,1.3,3.656,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,30,close_lead_caution,31.2,31.4,0.2,3.997,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,30,close_lead_caution,33.5,33.9,0.4,3.945,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,30,close_lead_caution,34.7,35.6,0.9,3.849,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,31,car_following,0.0,17.4,17.4,30.82,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,31,car_following,19.8,24.2,4.4,31.14,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,31,car_following,26.6,33.4,6.8,39.1,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,31,car_following,53.1,60.0,6.9,25.46,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,32,car_following,0.0,10.8,10.8,25.78,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,33,car_following,29.6,39.7,10.1,33.9,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,33,car_following,53.1,60.0,6.9,39.94,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,34,car_following,0.0,12.5,12.5,35.62,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,34,car_following,17.8,45.1,27.3,11.9,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,34,close_lead_caution,43.9,45.1,1.2,3.403,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,34,car_following,49.2,56.1,6.9,50.78,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,35,car_following,5.7,18.5,12.8,18.82,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,35,car_following,19.1,54.9,35.8,10.94,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,35,close_lead_caution,46.2,46.4,0.2,3.979,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,36,car_following,2.6,32.4,29.8,29.82,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,36,close_lead_caution,29.1,29.5,0.4,2.893,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,36,close_lead_caution,31.9,32.4,0.5,3.101,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,36,close_lead_caution,35.1,35.5,0.4,3.723,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,36,close_lead_caution,36.0,36.4,0.4,3.278,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,37,car_following,8.4,32.6,24.2,31.74,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,29,car_following,8.4,26.1,17.7,17.46,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,30,car_following,6.5,30.7,24.2,44.34,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,30,car_following,52.5,55.5,3.0,47.54,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,31,car_following,0.0,17.5,17.5,38.78,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,31,car_following,56.1,60.0,3.9,55.58,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,32,car_following,0.0,6.9,6.9,50.42,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,33,car_following,54.3,60.0,5.7,39.94,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,34,car_following,0.0,10.2,10.2,40.54,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,35,car_following,5.7,15.5,9.8,56.5,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,35,car_following,41.1,47.7,6.6,56.82,m (min range)
 b0c9d2329ad1606b,2018-08-02--08-34-47,37,steering_rate_high,36.5,37.4,0.9,20.225,deg/s
 b0c9d2329ad1606b,2018-08-02--08-34-47,37,steering_rate_high,37.9,38.8,0.9,20.279,deg/s
-b0c9d2329ad1606b,2018-08-02--08-34-47,37,close_lead_caution,43.7,43.9,0.2,3.749,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--08-34-47,37,car_following,45.2,49.3,4.1,22.82,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,37,close_lead_caution,45.3,46.1,0.8,3.368,s (min TTC)
+b0c9d2329ad1606b,2018-08-02--08-34-47,37,car_following,38.9,53.6,14.7,23.06,m (min range)
 b0c9d2329ad1606b,2018-08-02--08-34-47,38,moderate_braking,0.0,1.2,1.2,2.239,m/s2 (decel)
+b0c9d2329ad1606b,2018-08-02--08-34-47,38,car_following,0.4,23.5,23.1,8.54,m (min range)
 b0c9d2329ad1606b,2018-08-02--08-34-47,38,steering_rate_high,3.6,4.4,0.8,16.75,deg/s
-b0c9d2329ad1606b,2018-08-02--08-34-47,38,car_following,4.0,24.9,20.9,6.46,m (min range)
 b0c9d2329ad1606b,2018-08-02--08-34-47,38,steering_rate_high,20.7,21.4,0.7,17.8,deg/s
-b0c9d2329ad1606b,2018-08-02--08-34-47,38,car_following,36.0,60.0,24.0,10.38,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,39,car_following,9.3,22.5,13.2,13.14,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,39,car_following,7.3,29.4,22.1,6.9,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,39,close_lead_caution,20.3,21.4,1.1,2.636,s (min TTC)
 b0c9d2329ad1606b,2018-08-02--08-34-47,39,moderate_braking,21.0,23.1,2.1,2.716,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-02--08-34-47,39,steering_rate_high,21.0,21.8,0.8,16.567,deg/s
 b0c9d2329ad1606b,2018-08-02--08-34-47,39,steering_rate_high,23.6,24.5,0.9,22.918,deg/s
-b0c9d2329ad1606b,2018-08-02--08-34-47,39,car_following,25.0,52.2,27.2,15.98,m (min range)
 b0c9d2329ad1606b,2018-08-02--08-34-47,39,steering_rate_high,31.3,32.2,0.9,20.45,deg/s
 b0c9d2329ad1606b,2018-08-02--08-34-47,39,steering_rate_high,33.2,33.9,0.7,16.9,deg/s
-b0c9d2329ad1606b,2018-08-02--08-34-47,39,car_following,54.6,60.0,5.4,18.34,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,40,car_following,4.3,8.3,4.0,40.9,m (min range)
-b0c9d2329ad1606b,2018-08-02--08-34-47,40,car_following,16.2,56.9,40.7,11.3,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,39,car_following,47.6,60.0,12.4,21.62,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,40,car_following,0.0,8.0,8.0,29.3,m (min range)
+b0c9d2329ad1606b,2018-08-02--08-34-47,40,car_following,13.1,60.0,46.9,23.06,m (min range)
 b0c9d2329ad1606b,2018-08-02--08-34-47,40,moderate_braking,58.6,60.0,1.4,2.299,m/s2 (decel)
-b0c9d2329ad1606b,2018-08-02--16-41-38,5,car_following,8.8,35.0,26.2,11.54,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,5,car_following,11.4,22.2,10.8,9.46,m (min range)
 b0c9d2329ad1606b,2018-08-02--16-41-38,5,moderate_braking,46.8,51.0,4.2,2.74,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-02--16-41-38,5,steering_rate_high,50.7,51.6,0.9,19.678,deg/s
+b0c9d2329ad1606b,2018-08-02--16-41-38,6,car_following,22.2,58.4,36.2,6.94,m (min range)
 b0c9d2329ad1606b,2018-08-02--16-41-38,6,steering_rate_high,25.4,26.2,0.8,17.625,deg/s
 b0c9d2329ad1606b,2018-08-02--16-41-38,6,steering_rate_high,30.4,31.1,0.7,16.6,deg/s
-b0c9d2329ad1606b,2018-08-02--16-41-38,6,car_following,36.4,41.4,5.0,16.18,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,6,car_following,53.9,59.1,5.2,6.5,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,7,car_following,10.4,57.9,47.5,7.14,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,7,car_following,9.6,60.0,50.4,6.26,m (min range)
 b0c9d2329ad1606b,2018-08-02--16-41-38,7,steering_rate_high,24.4,25.2,0.8,18.356,deg/s
-b0c9d2329ad1606b,2018-08-02--16-41-38,7,close_lead_caution,28.9,29.3,0.4,2.518,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,8,car_following,0.0,60.0,60.0,14.9,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,8,close_lead_caution,45.1,45.3,0.2,3.367,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,8,close_lead_caution,56.1,57.1,1.0,3.529,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,car_following,0.0,32.7,32.7,9.7,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,close_lead_caution,7.3,7.7,0.4,3.415,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,close_lead_caution,9.2,10.6,1.4,3.754,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,close_lead_caution,16.9,20.7,3.8,3.26,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,close_lead_caution,23.3,23.8,0.5,3.861,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,close_lead_caution,24.4,24.8,0.4,3.692,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,car_following,33.7,60.0,26.3,11.62,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,close_lead_caution,35.7,36.6,0.9,3.385,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,9,close_lead_caution,46.1,47.5,1.4,3.56,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,10,car_following,3.2,17.2,14.0,12.86,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,10,car_following,17.7,53.6,35.9,16.78,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,11,car_following,0.4,60.0,59.6,11.94,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,11,close_lead_caution,13.8,18.6,4.8,3.37,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,11,close_lead_caution,35.0,36.1,1.1,3.049,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,11,close_lead_caution,44.9,45.3,0.4,3.71,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,12,car_following,0.0,60.0,60.0,10.38,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,12,close_lead_caution,5.6,5.8,0.2,3.964,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,12,close_lead_caution,10.1,10.9,0.8,3.84,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,12,close_lead_caution,12.2,12.6,0.4,3.838,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,12,close_lead_caution,13.2,14.7,1.5,3.249,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,12,close_lead_caution,41.3,43.6,2.3,3.729,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,13,car_following,0.0,60.0,60.0,17.38,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,14,car_following,0.0,42.7,42.7,20.5,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,14,close_lead_caution,27.2,33.3,6.1,2.752,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,14,car_following,51.7,60.0,8.3,38.54,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,14,close_lead_caution,54.4,56.8,2.4,3.207,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,14,close_lead_caution,57.5,58.3,0.8,3.125,s (min TTC)
-b0c9d2329ad1606b,2018-08-02--16-41-38,17,car_following,3.0,18.0,15.0,12.66,m (min range)
-b0c9d2329ad1606b,2018-08-02--16-41-38,17,close_lead_caution,17.4,18.0,0.6,3.768,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,4,car_following,0.0,34.6,34.6,21.5,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,4,car_following,48.7,60.0,11.3,21.22,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,8,car_following,0.0,11.8,11.8,22.82,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,8,car_following,14.8,60.0,45.2,15.9,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,9,car_following,0.0,60.0,60.0,29.66,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,10,car_following,0.0,60.0,60.0,13.14,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,11,car_following,0.0,60.0,60.0,28.46,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,12,car_following,0.0,49.3,49.3,27.94,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,13,car_following,0.0,60.0,60.0,23.46,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,14,car_following,0.0,35.3,35.3,36.78,m (min range)
+b0c9d2329ad1606b,2018-08-02--16-41-38,17,car_following,0.0,12.3,12.3,37.54,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,4,car_following,49.2,60.0,10.8,51.98,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,5,car_following,0.0,10.4,10.4,52.42,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,7,car_following,0.0,31.9,31.9,35.02,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,7,car_following,37.6,45.5,7.9,11.54,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,7,car_following,0.0,20.6,20.6,35.02,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,7,car_following,37.6,60.0,22.4,11.54,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,7,close_lead_caution,41.5,42.2,0.7,3.384,s (min TTC)
 b0c9d2329ad1606b,2018-08-03--10-35-16,7,moderate_braking,41.9,42.8,0.9,2.432,m/s2 (decel)
-b0c9d2329ad1606b,2018-08-03--10-35-16,7,car_following,51.5,60.0,8.5,18.82,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,8,car_following,0.0,18.6,18.6,11.58,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,8,close_lead_caution,18.1,18.6,0.5,3.786,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,8,car_following,36.1,41.6,5.5,23.1,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,8,car_following,0.0,8.5,8.5,46.98,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,8,car_following,56.4,60.0,3.6,55.5,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,9,car_following,0.0,34.4,34.4,16.3,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,9,close_lead_caution,14.2,15.4,1.2,3.565,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,9,car_following,39.7,43.6,3.9,36.7,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,9,car_following,49.9,58.3,8.4,39.46,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,10,car_following,0.0,17.0,17.0,27.26,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,10,close_lead_caution,5.7,8.8,3.1,3.597,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,10,close_lead_caution,9.7,11.0,1.3,3.767,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,10,close_lead_caution,12.0,17.0,5.0,3.442,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,10,car_following,19.0,25.9,6.9,21.06,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,10,close_lead_caution,22.0,22.6,0.6,3.497,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,10,close_lead_caution,23.7,24.2,0.5,3.332,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,11,car_following,0.0,22.7,22.7,17.5,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,11,car_following,36.2,60.0,23.8,25.98,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,car_following,0.0,38.9,38.9,10.42,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,close_lead_caution,5.5,5.8,0.3,3.791,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,close_lead_caution,11.7,11.9,0.2,2.944,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,close_lead_caution,23.2,24.9,1.7,3.807,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,close_lead_caution,25.3,26.5,1.2,3.721,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,close_lead_caution,27.8,28.1,0.3,3.263,s (min TTC)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,car_following,39.6,60.0,20.4,22.14,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,12,close_lead_caution,41.5,46.1,4.6,2.803,s (min TTC)
+b0c9d2329ad1606b,2018-08-03--10-35-16,9,car_following,0.0,19.4,19.4,45.06,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,9,car_following,20.2,38.9,18.7,28.86,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,11,car_following,0.0,8.7,8.7,52.54,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,11,car_following,44.0,49.0,5.0,53.14,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,12,car_following,0.0,21.1,21.1,33.66,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,12,car_following,30.4,33.8,3.4,52.22,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,12,car_following,37.2,60.0,22.8,10.42,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,13,car_following,0.0,60.0,60.0,8.46,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,13,moderate_braking,37.4,38.4,1.0,2.049,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-03--10-35-16,13,steering_rate_high,53.0,54.0,1.0,24.333,deg/s
@@ -395,344 +258,228 @@ b0c9d2329ad1606b,2018-08-03--10-35-16,13,moderate_braking,54.9,56.1,1.2,2.23,m/s
 b0c9d2329ad1606b,2018-08-03--10-35-16,13,steering_rate_high,55.8,56.8,1.0,44.175,deg/s
 b0c9d2329ad1606b,2018-08-03--10-35-16,13,steering_rate_high,56.6,57.9,1.3,63.792,deg/s
 b0c9d2329ad1606b,2018-08-03--10-35-16,13,steering_rate_high,58.2,60.0,1.8,48.225,deg/s
-b0c9d2329ad1606b,2018-08-03--10-35-16,14,car_following,0.0,6.3,6.3,12.06,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,14,car_following,0.0,15.5,15.5,11.9,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,14,steering_rate_high,0.3,1.2,0.9,24.072,deg/s
-b0c9d2329ad1606b,2018-08-03--10-35-16,14,car_following,7.1,13.2,6.1,44.26,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,14,moderate_braking,13.1,15.1,2.0,2.191,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-03--10-35-16,14,steering_rate_high,15.2,19.4,4.2,188.678,deg/s
-b0c9d2329ad1606b,2018-08-03--10-35-16,14,car_following,19.5,56.6,37.1,7.06,m (min range)
+b0c9d2329ad1606b,2018-08-03--10-35-16,14,car_following,16.7,28.5,11.8,8.62,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,14,steering_rate_high,19.5,21.3,1.8,49.3,deg/s
 b0c9d2329ad1606b,2018-08-03--10-35-16,14,steering_rate_high,22.1,23.0,0.9,22.85,deg/s
 b0c9d2329ad1606b,2018-08-03--10-35-16,14,steering_rate_high,25.2,26.1,0.9,23.222,deg/s
-b0c9d2329ad1606b,2018-08-03--10-35-16,15,car_following,0.1,51.6,51.5,7.38,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,15,close_lead_caution,3.4,4.4,1.0,2.441,s (min TTC)
+b0c9d2329ad1606b,2018-08-03--10-35-16,15,car_following,0.0,12.0,12.0,7.86,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,15,steering_rate_high,3.9,4.9,1.0,20.164,deg/s
 b0c9d2329ad1606b,2018-08-03--10-35-16,15,steering_rate_high,5.8,6.5,0.7,15.45,deg/s
+b0c9d2329ad1606b,2018-08-03--10-35-16,15,close_lead_caution,8.8,9.2,0.4,2.981,s (min TTC)
 b0c9d2329ad1606b,2018-08-03--10-35-16,15,steering_rate_high,11.6,12.7,1.1,38.408,deg/s
+b0c9d2329ad1606b,2018-08-03--10-35-16,15,car_following,13.3,49.8,36.5,8.78,m (min range)
 b0c9d2329ad1606b,2018-08-03--10-35-16,15,steering_rate_high,14.2,14.9,0.7,17.703,deg/s
 b0c9d2329ad1606b,2018-08-03--10-35-16,15,steering_rate_high,29.4,30.1,0.7,19.111,deg/s
-b0c9d2329ad1606b,2018-08-03--10-35-16,16,car_following,5.9,60.0,54.1,7.54,m (min range)
-b0c9d2329ad1606b,2018-08-03--10-35-16,16,close_lead_caution,28.1,31.0,2.9,2.201,s (min TTC)
-b0c9d2329ad1606b,2018-08-06--10-04-53,25,car_following,0.0,60.0,60.0,13.58,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,26,car_following,0.0,37.5,37.5,36.86,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,29,close_lead_caution,2.2,3.0,0.8,3.023,s (min TTC)
-b0c9d2329ad1606b,2018-08-06--10-04-53,29,car_following,4.1,60.0,55.9,33.98,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,29,close_lead_caution,4.5,5.8,1.3,2.903,s (min TTC)
-b0c9d2329ad1606b,2018-08-06--10-04-53,29,close_lead_caution,6.1,6.8,0.7,2.938,s (min TTC)
-b0c9d2329ad1606b,2018-08-06--10-04-53,29,close_lead_caution,7.1,16.4,9.3,3.189,s (min TTC)
-b0c9d2329ad1606b,2018-08-06--10-04-53,29,close_lead_caution,25.4,26.9,1.5,3.405,s (min TTC)
-b0c9d2329ad1606b,2018-08-06--10-04-53,29,close_lead_caution,27.3,27.7,0.4,3.147,s (min TTC)
+b0c9d2329ad1606b,2018-08-03--10-35-16,16,car_following,5.3,60.0,54.7,6.74,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,25,car_following,3.1,60.0,56.9,42.94,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,26,car_following,0.0,34.0,34.0,45.54,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,29,car_following,15.7,60.0,44.3,46.86,m (min range)
 b0c9d2329ad1606b,2018-08-06--10-04-53,30,car_following,0.0,4.6,4.6,55.7,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,30,car_following,11.6,60.0,48.4,45.46,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,30,car_following,13.8,19.4,5.6,38.02,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,30,car_following,20.3,60.0,39.7,45.46,m (min range)
 b0c9d2329ad1606b,2018-08-06--10-04-53,31,car_following,0.0,4.7,4.7,53.98,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,31,car_following,20.4,32.5,12.1,47.62,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,32,car_following,8.3,33.4,25.1,24.14,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,32,close_lead_caution,31.5,33.4,1.9,3.375,s (min TTC)
-b0c9d2329ad1606b,2018-08-06--10-04-53,34,car_following,3.5,34.6,31.1,18.22,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,34,car_following,35.2,40.8,5.6,37.18,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,34,car_following,43.7,46.9,3.2,26.26,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,34,car_following,56.7,60.0,3.3,21.74,m (min range)
-b0c9d2329ad1606b,2018-08-06--10-04-53,35,car_following,0.0,46.5,46.5,14.7,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,31,car_following,20.4,32.5,12.1,45.98,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,34,car_following,12.8,30.9,18.1,18.22,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,34,car_following,49.8,60.0,10.2,21.74,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,35,car_following,0.0,48.9,48.9,9.58,m (min range)
 b0c9d2329ad1606b,2018-08-06--10-04-53,35,steering_rate_high,8.2,9.2,1.0,28.375,deg/s
-b0c9d2329ad1606b,2018-08-06--10-04-53,35,car_following,48.6,52.8,4.2,8.38,m (min range)
+b0c9d2329ad1606b,2018-08-06--10-04-53,36,car_following,27.3,60.0,32.7,6.54,m (min range)
 b0c9d2329ad1606b,2018-08-06--10-04-53,36,steering_rate_high,28.2,29.1,0.9,25.2,deg/s
-b0c9d2329ad1606b,2018-08-06--10-04-53,36,car_following,32.1,60.0,27.9,18.02,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,3,car_following,7.0,47.4,40.4,12.82,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,3,car_following,56.8,60.0,3.2,9.62,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,4,car_following,0.0,15.9,15.9,12.62,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,4,close_lead_caution,11.4,11.8,0.4,3.607,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,4,car_following,16.8,43.0,26.2,10.74,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,3,car_following,2.0,50.6,48.6,10.1,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,3,car_following,56.0,60.0,4.0,8.38,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,4,car_following,0.0,60.0,60.0,10.7,m (min range)
 b0c9d2329ad1606b,2018-08-10--22-42-26,4,steering_rate_high,41.4,42.2,0.8,18.058,deg/s
 b0c9d2329ad1606b,2018-08-10--22-42-26,4,steering_rate_high,43.2,44.3,1.1,50.356,deg/s
-b0c9d2329ad1606b,2018-08-10--22-42-26,4,car_following,44.4,60.0,15.6,14.74,m (min range)
 b0c9d2329ad1606b,2018-08-10--22-42-26,4,steering_rate_high,45.8,46.5,0.7,17.861,deg/s
-b0c9d2329ad1606b,2018-08-10--22-42-26,5,car_following,0.0,5.0,5.0,22.18,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,5,car_following,13.9,60.0,46.1,29.5,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,5,close_lead_caution,40.9,41.3,0.4,3.716,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,6,car_following,17.8,25.1,7.3,35.58,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,6,close_lead_caution,17.8,18.5,0.7,3.369,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,6,car_following,31.5,49.5,18.0,38.14,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,6,close_lead_caution,53.7,54.4,0.7,2.898,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,7,car_following,3.0,59.9,56.9,19.98,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,7,close_lead_caution,3.0,3.4,0.4,2.95,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,7,close_lead_caution,6.9,7.9,1.0,3.495,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,7,close_lead_caution,57.8,58.2,0.4,3.766,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,8,car_following,0.2,20.8,20.6,21.46,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,8,close_lead_caution,2.3,2.5,0.2,3.917,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,8,close_lead_caution,7.3,7.6,0.3,3.9,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,8,close_lead_caution,9.0,12.3,3.3,3.648,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,8,close_lead_caution,16.7,20.2,3.5,3.43,s (min TTC)
-b0c9d2329ad1606b,2018-08-10--22-42-26,8,car_following,32.3,60.0,27.7,15.06,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,9,car_following,15.6,60.0,44.4,10.26,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,10,car_following,0.0,28.3,28.3,58.06,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,0.0,4.4,4.4,34.62,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,15.8,19.8,4.0,53.78,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,27.1,31.2,4.1,14.66,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,5,car_following,0.0,3.8,3.8,23.94,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,5,car_following,9.9,60.0,50.1,39.7,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,6,car_following,49.4,56.3,6.9,41.82,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,7,car_following,7.5,10.9,3.4,52.58,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,7,car_following,39.5,56.2,16.7,39.7,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,8,car_following,30.2,51.6,21.4,36.14,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,9,car_following,0.0,6.2,6.2,45.9,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,9,car_following,20.3,38.6,18.3,55.1,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,9,car_following,43.6,60.0,16.4,56.3,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,10,car_following,13.2,20.6,7.4,58.06,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,0.0,10.3,10.3,34.62,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,27.1,40.9,13.8,38.58,m (min range)
 b0c9d2329ad1606b,2018-08-10--22-42-26,12,steering_rate_high,31.0,31.7,0.7,15.525,deg/s
-b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,35.0,42.5,7.5,38.58,m (min range)
-b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,43.0,60.0,17.0,24.02,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,26,car_following,38.5,53.6,15.1,51.98,m (min range)
+b0c9d2329ad1606b,2018-08-10--22-42-26,12,car_following,41.3,60.0,18.7,43.9,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,26,car_following,37.9,53.6,15.7,51.98,m (min range)
 b0c9d2329ad1606b,2018-08-14--10-32-01,27,car_following,15.1,27.3,12.2,54.66,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,27,car_following,52.5,55.8,3.3,19.82,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,28,car_following,6.5,14.9,8.4,56.14,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,28,car_following,18.1,31.3,13.2,14.22,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,28,close_lead_caution,32.7,32.9,0.2,3.883,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,28,car_following,33.7,60.1,26.4,20.34,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,28,close_lead_caution,33.7,36.5,2.8,3.226,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,car_following,0.0,14.0,14.0,31.54,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,car_following,24.2,30.2,6.0,28.22,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,close_lead_caution,26.8,27.1,0.3,3.826,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,close_lead_caution,27.4,27.6,0.2,3.986,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,car_following,32.3,50.1,17.8,28.1,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,close_lead_caution,34.2,35.0,0.8,3.832,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,close_lead_caution,35.4,37.0,1.6,3.528,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,29,close_lead_caution,37.6,39.3,1.7,2.826,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,30,car_following,7.3,60.0,52.7,47.34,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,31,car_following,0.0,3.8,3.8,48.18,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,31,car_following,14.3,25.7,11.4,47.34,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,31,car_following,28.4,60.0,31.6,40.86,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,28,car_following,56.4,60.1,3.7,31.42,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,29,car_following,0.0,12.4,12.4,36.02,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,29,car_following,34.0,50.1,16.1,56.34,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,30,car_following,7.3,18.9,11.6,53.38,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,30,car_following,26.7,40.7,14.0,56.78,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,30,car_following,42.7,60.0,17.3,47.34,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,31,car_following,0.0,7.4,7.4,48.18,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,31,car_following,28.4,60.0,31.6,43.54,m (min range)
 b0c9d2329ad1606b,2018-08-14--10-32-01,32,car_following,0.0,14.4,14.4,50.1,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,33,car_following,2.5,10.8,8.3,58.1,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,33,car_following,21.2,60.0,38.8,15.78,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,33,close_lead_caution,37.6,38.4,0.8,3.149,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,34,car_following,8.0,18.2,10.2,53.38,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,34,car_following,22.0,39.4,17.4,30.18,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,34,car_following,55.4,60.0,4.6,31.38,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,34,close_lead_caution,56.3,60.0,3.7,2.903,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,35,car_following,0.0,5.8,5.8,40.34,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,35,car_following,16.2,24.0,7.8,37.7,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,35,close_lead_caution,22.8,24.0,1.2,3.612,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--10-32-01,35,car_following,30.2,41.5,11.3,49.86,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,35,car_following,43.1,48.5,5.4,38.74,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,36,car_following,0.0,3.2,3.2,18.42,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,36,car_following,6.3,11.7,5.4,29.26,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,33,car_following,21.2,48.3,27.1,45.5,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,33,car_following,52.1,58.1,6.0,34.06,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,34,car_following,31.0,34.0,3.0,55.22,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,34,car_following,52.0,60.0,8.0,37.58,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,35,car_following,30.8,56.6,25.8,35.78,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,36,car_following,0.0,11.1,11.1,18.42,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,36,car_following,27.2,33.6,6.4,24.7,m (min range)
 b0c9d2329ad1606b,2018-08-14--10-32-01,36,moderate_braking,36.8,39.7,2.9,2.583,m/s2 (decel)
-b0c9d2329ad1606b,2018-08-14--10-32-01,37,car_following,35.8,50.3,14.5,16.62,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,37,car_following,31.1,46.5,15.4,5.46,m (min range)
 b0c9d2329ad1606b,2018-08-14--10-32-01,37,steering_rate_high,38.6,39.5,0.9,24.05,deg/s
-b0c9d2329ad1606b,2018-08-14--10-32-01,37,car_following,51.5,60.0,8.5,32.82,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,38,car_following,0.0,18.6,18.6,39.9,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,38,car_following,19.2,48.9,29.7,45.3,m (min range)
-b0c9d2329ad1606b,2018-08-14--10-32-01,38,hard_braking,50.2,56.8,6.6,3.276,m/s2 (decel)
+b0c9d2329ad1606b,2018-08-14--10-32-01,37,car_following,50.5,60.0,9.5,30.82,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,38,car_following,0.0,54.3,54.3,16.7,m (min range)
+b0c9d2329ad1606b,2018-08-14--10-32-01,38,moderate_braking,50.2,56.8,6.6,3.276,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-14--10-32-01,38,steering_rate_high,51.5,52.2,0.7,16.278,deg/s
+b0c9d2329ad1606b,2018-08-14--10-32-01,38,close_lead_caution,51.9,54.3,2.4,2.63,s (min TTC)
 b0c9d2329ad1606b,2018-08-14--20-41-07,4,moderate_braking,48.3,50.3,2.0,2.304,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-14--20-41-07,4,moderate_braking,52.5,55.5,3.0,2.391,m/s2 (decel)
+b0c9d2329ad1606b,2018-08-14--20-41-07,5,car_following,11.3,52.0,40.7,5.9,m (min range)
 b0c9d2329ad1606b,2018-08-14--20-41-07,5,steering_rate_high,13.9,14.8,0.9,20.2,deg/s
-b0c9d2329ad1606b,2018-08-14--20-41-07,5,car_following,14.9,23.9,9.0,13.18,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,5,car_following,26.9,45.7,18.8,27.34,m (min range)
 b0c9d2329ad1606b,2018-08-14--20-41-07,5,moderate_braking,52.9,53.8,0.9,2.079,m/s2 (decel)
-b0c9d2329ad1606b,2018-08-14--20-41-07,5,car_following,56.8,60.0,3.2,8.34,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,6,car_following,0.0,17.4,17.4,11.14,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,6,car_following,17.9,50.7,32.8,27.86,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,6,car_following,52.5,60.0,7.5,29.78,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,7,car_following,0.0,15.9,15.9,30.9,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,7,car_following,32.9,60.0,27.1,41.02,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,8,car_following,4.3,9.9,5.6,47.9,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,8,car_following,16.5,19.9,3.4,27.26,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,8,close_lead_caution,17.2,19.9,2.7,2.782,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,car_following,12.4,28.6,16.2,28.7,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,close_lead_caution,29.0,30.1,1.1,3.834,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,car_following,30.6,36.6,6.0,26.18,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,close_lead_caution,30.6,36.6,6.0,3.413,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,close_lead_caution,37.4,40.4,3.0,3.263,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,close_lead_caution,40.8,43.7,2.9,3.545,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,car_following,45.3,60.0,14.7,27.7,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,9,close_lead_caution,45.3,46.9,1.6,3.47,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,car_following,0.0,45.3,45.3,17.22,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,close_lead_caution,5.2,6.1,0.9,3.759,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,close_lead_caution,6.6,7.5,0.9,3.851,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,close_lead_caution,7.9,11.1,3.2,3.755,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,close_lead_caution,13.0,13.7,0.7,3.553,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,close_lead_caution,14.0,15.7,1.7,3.56,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,close_lead_caution,16.1,23.0,6.9,3.556,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,10,car_following,46.5,54.3,7.8,41.62,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,11,close_lead_caution,20.4,20.9,0.5,2.972,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,11,close_lead_caution,21.3,22.4,1.1,3.23,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,11,car_following,24.0,34.1,10.1,27.98,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,11,close_lead_caution,24.8,28.6,3.8,3.48,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,11,car_following,36.3,41.2,4.9,42.1,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,11,car_following,48.8,52.5,3.7,45.74,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,12,close_lead_caution,0.1,1.5,1.4,3.532,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,12,close_lead_caution,4.9,5.3,0.4,3.858,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,12,close_lead_caution,19.1,19.6,0.5,3.426,s (min TTC)
-b0c9d2329ad1606b,2018-08-14--20-41-07,12,car_following,21.4,60.0,38.6,11.42,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,13,car_following,0.0,22.0,22.0,26.7,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,13,car_following,29.6,32.6,3.0,50.06,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,14,car_following,3.2,7.5,4.3,48.94,m (min range)
-b0c9d2329ad1606b,2018-08-14--20-41-07,16,close_lead_caution,17.2,17.6,0.4,2.991,s (min TTC)
-b0c9d2329ad1606b,2018-08-15--09-01-03,16,car_following,1.6,8.7,7.1,57.9,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,16,car_following,30.2,60.0,29.8,38.7,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,5,car_following,56.2,60.0,3.8,7.62,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,6,car_following,0.0,60.0,60.0,11.14,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,7,car_following,0.0,16.4,16.4,30.9,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,7,car_following,36.2,56.7,20.5,43.54,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,9,car_following,38.9,44.4,5.5,33.94,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,11,car_following,32.0,39.5,7.5,44.1,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,11,car_following,47.8,55.0,7.2,27.26,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,12,car_following,10.1,15.6,5.5,47.58,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,12,car_following,36.8,40.7,3.9,43.26,m (min range)
+b0c9d2329ad1606b,2018-08-14--20-41-07,14,car_following,13.4,16.9,3.5,24.26,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,16,car_following,30.2,40.6,10.4,52.7,m (min range)
 b0c9d2329ad1606b,2018-08-15--09-01-03,16,steering_rate_high,41.4,42.1,0.7,17.067,deg/s
-b0c9d2329ad1606b,2018-08-15--09-01-03,17,car_following,0.0,6.6,6.6,39.02,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,16,car_following,44.5,60.0,15.5,38.7,m (min range)
 b0c9d2329ad1606b,2018-08-15--09-01-03,17,steering_rate_high,2.1,3.2,1.1,24.311,deg/s
 b0c9d2329ad1606b,2018-08-15--09-01-03,17,steering_rate_high,4.0,4.9,0.9,21.15,deg/s
 b0c9d2329ad1606b,2018-08-15--09-01-03,17,steering_rate_high,8.1,8.9,0.8,15.45,deg/s
+b0c9d2329ad1606b,2018-08-15--09-01-03,17,car_following,9.0,15.9,6.9,49.02,m (min range)
 b0c9d2329ad1606b,2018-08-15--09-01-03,17,steering_rate_high,9.1,9.8,0.7,15.825,deg/s
-b0c9d2329ad1606b,2018-08-15--09-01-03,17,car_following,12.1,15.9,3.8,55.7,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,17,car_following,27.1,37.7,10.6,29.02,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,17,car_following,27.8,40.6,12.8,24.34,m (min range)
 b0c9d2329ad1606b,2018-08-15--09-01-03,17,steering_rate_high,46.6,47.5,0.9,19.775,deg/s
 b0c9d2329ad1606b,2018-08-15--09-01-03,17,car_following,57.0,60.0,3.0,57.42,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,18,car_following,0.0,23.8,23.8,23.18,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,18,car_following,25.8,33.1,7.3,28.54,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,18,car_following,34.4,60.0,25.6,37.86,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,19,car_following,0.0,60.0,60.0,13.38,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,20,car_following,0.0,11.9,11.9,49.74,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,20,car_following,17.4,36.6,19.2,20.06,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,20,car_following,39.5,44.4,4.9,43.26,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,20,car_following,46.6,60.0,13.4,42.22,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,20,close_lead_caution,55.5,55.7,0.2,3.901,s (min TTC)
-b0c9d2329ad1606b,2018-08-15--09-01-03,21,car_following,6.0,21.5,15.5,17.34,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,21,car_following,29.2,60.0,30.8,7.06,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,22,car_following,0.0,60.0,60.0,11.06,m (min range)
-b0c9d2329ad1606b,2018-08-15--09-01-03,22,close_lead_caution,47.1,47.3,0.2,3.807,s (min TTC)
-b0c9d2329ad1606b,2018-08-15--09-01-03,23,car_following,0.0,11.7,11.7,57.98,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,18,car_following,0.0,23.8,23.8,51.98,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,18,car_following,37.0,60.0,23.0,47.54,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,19,car_following,0.0,20.4,20.4,47.26,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,20,car_following,1.7,41.4,39.7,14.74,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,20,car_following,44.3,50.1,5.8,9.1,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,21,car_following,29.5,60.0,30.5,7.38,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,22,car_following,0.0,18.1,18.1,47.02,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,22,car_following,21.9,44.5,22.6,53.14,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,23,car_following,0.0,6.2,6.2,24.94,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,23,car_following,11.5,19.8,8.3,33.1,m (min range)
+b0c9d2329ad1606b,2018-08-15--09-01-03,23,car_following,38.9,42.5,3.6,53.86,m (min range)
 b0c9d2329ad1606b,2018-08-16--21-52-30,5,car_following,0.0,6.8,6.8,33.54,m (min range)
 b0c9d2329ad1606b,2018-08-16--21-52-30,5,steering_rate_high,32.5,33.2,0.7,19.392,deg/s
 b0c9d2329ad1606b,2018-08-16--21-52-30,5,steering_rate_high,35.2,35.9,0.7,16.833,deg/s
-b0c9d2329ad1606b,2018-08-16--21-52-30,5,car_following,43.4,50.2,6.8,49.7,m (min range)
 b0c9d2329ad1606b,2018-08-16--21-52-30,5,steering_rate_high,44.2,44.9,0.7,17.025,deg/s
 b0c9d2329ad1606b,2018-08-16--21-52-30,5,steering_rate_high,45.0,45.7,0.7,16.222,deg/s
 b0c9d2329ad1606b,2018-08-16--21-52-30,5,steering_rate_high,45.8,46.8,1.0,22.55,deg/s
 b0c9d2329ad1606b,2018-08-16--21-52-30,5,steering_rate_high,54.0,54.7,0.7,18.1,deg/s
 b0c9d2329ad1606b,2018-08-16--21-52-30,6,steering_rate_high,0.2,1.5,1.3,27.8,deg/s
-b0c9d2329ad1606b,2018-08-16--21-52-30,6,car_following,42.7,60.0,17.3,51.14,m (min range)
-b0c9d2329ad1606b,2018-08-16--21-52-30,8,car_following,0.0,13.4,13.4,45.3,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,29,car_following,31.0,56.6,25.6,28.26,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,30,car_following,0.8,9.6,8.8,30.98,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,30,close_lead_caution,5.9,9.6,3.7,2.668,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,30,close_lead_caution,44.4,44.6,0.2,3.846,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,30,car_following,46.2,50.5,4.3,36.82,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,30,close_lead_caution,46.2,50.5,4.3,3.133,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,30,car_following,51.4,55.2,3.8,31.98,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,30,close_lead_caution,51.4,55.2,3.8,2.863,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,31,car_following,38.8,47.3,8.5,51.94,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,31,car_following,48.3,60.0,11.7,16.58,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,32,car_following,0.0,60.0,60.0,16.86,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,32,close_lead_caution,58.0,60.0,2.0,3.742,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,33,car_following,0.0,60.0,60.0,11.82,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,33,close_lead_caution,0.0,0.2,0.2,3.607,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,33,close_lead_caution,21.8,22.2,0.4,3.788,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,34,car_following,0.0,29.0,29.0,10.34,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,34,close_lead_caution,20.5,21.5,1.0,2.528,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,34,close_lead_caution,22.4,22.9,0.5,2.204,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,34,car_following,37.4,46.3,8.9,16.7,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,34,close_lead_caution,43.2,44.1,0.9,3.554,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,34,car_following,47.3,50.8,3.5,14.06,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,34,close_lead_caution,47.3,48.9,1.6,2.904,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,35,car_following,9.0,60.0,51.0,12.86,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,35,close_lead_caution,23.4,27.4,4.0,3.311,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,35,close_lead_caution,28.3,28.6,0.3,3.252,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,35,close_lead_caution,36.5,37.4,0.9,3.707,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,36,car_following,0.0,13.5,13.5,49.9,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,36,car_following,17.4,60.0,42.6,11.62,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,36,close_lead_caution,44.9,46.0,1.1,3.214,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,37,car_following,0.0,34.1,34.1,4.74,m (min range)
+b0c9d2329ad1606b,2018-08-16--21-52-30,6,car_following,51.0,60.0,9.0,53.94,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,32,car_following,0.5,13.5,13.0,52.3,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,32,car_following,21.2,60.0,38.8,50.82,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,33,car_following,0.0,34.7,34.7,29.62,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,33,car_following,48.7,60.0,11.3,19.54,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,34,car_following,0.0,25.2,25.2,27.78,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,35,car_following,8.7,20.9,12.2,48.26,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,35,car_following,21.4,30.4,9.0,47.26,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,35,car_following,33.1,60.0,26.9,37.54,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,36,car_following,0.0,13.3,13.3,49.9,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,36,car_following,15.9,60.0,44.1,17.9,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,37,car_following,0.0,27.8,27.8,12.54,m (min range)
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,6.1,6.8,0.7,15.656,deg/s
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,7.2,7.9,0.7,16.811,deg/s
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,23.7,24.7,1.0,40.9,deg/s
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,25.0,26.3,1.3,101.625,deg/s
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,27.4,35.0,7.6,186.45,deg/s
+b0c9d2329ad1606b,2018-08-17--12-07-08,37,car_following,31.5,34.9,3.4,5.34,m (min range)
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,34.8,36.2,1.4,111.469,deg/s
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,36.6,37.5,0.9,24.844,deg/s
 b0c9d2329ad1606b,2018-08-17--12-07-08,37,steering_rate_high,40.8,41.5,0.7,16.55,deg/s
-b0c9d2329ad1606b,2018-08-17--12-07-08,38,car_following,15.9,30.9,15.0,7.14,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,38,car_following,14.9,44.8,29.9,7.14,m (min range)
 b0c9d2329ad1606b,2018-08-17--12-07-08,38,steering_rate_high,16.6,17.6,1.0,44.022,deg/s
-b0c9d2329ad1606b,2018-08-17--12-07-08,38,car_following,35.9,49.5,13.6,7.06,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,38,close_lead_caution,44.4,44.8,0.4,3.186,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--12-07-08,38,moderate_braking,44.5,45.9,1.4,2.661,m/s2 (decel)
+b0c9d2329ad1606b,2018-08-17--12-07-08,39,car_following,56.8,60.0,3.2,5.9,m (min range)
 b0c9d2329ad1606b,2018-08-17--12-07-08,39,steering_rate_high,57.8,58.7,0.9,31.453,deg/s
-b0c9d2329ad1606b,2018-08-17--12-07-08,40,car_following,0.0,8.5,8.5,10.3,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,40,close_lead_caution,1.6,1.8,0.2,3.82,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--12-07-08,40,close_lead_caution,2.6,2.9,0.3,3.962,s (min TTC)
+b0c9d2329ad1606b,2018-08-17--12-07-08,40,car_following,0.0,8.9,8.9,11.5,m (min range)
 b0c9d2329ad1606b,2018-08-17--12-07-08,40,steering_rate_high,8.9,9.8,0.9,17.075,deg/s
-b0c9d2329ad1606b,2018-08-17--12-07-08,40,car_following,9.6,38.1,28.5,15.46,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,40,car_following,11.3,42.8,31.5,9.46,m (min range)
 b0c9d2329ad1606b,2018-08-17--12-07-08,40,steering_rate_high,11.9,12.6,0.7,15.525,deg/s
-b0c9d2329ad1606b,2018-08-17--12-07-08,41,car_following,0.0,43.5,43.5,12.5,m (min range)
-b0c9d2329ad1606b,2018-08-17--12-07-08,41,car_following,46.1,58.7,12.6,19.9,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,40,car_following,51.8,60.0,8.2,5.38,m (min range)
+b0c9d2329ad1606b,2018-08-17--12-07-08,41,car_following,0.0,60.0,60.0,17.14,m (min range)
 b0c9d2329ad1606b,2018-08-17--12-07-08,41,steering_rate_high,58.8,59.6,0.8,20.475,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,5,car_following,0.0,39.9,39.9,15.34,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,5,car_following,41.5,46.7,5.2,16.94,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,5,car_following,47.1,60.0,12.9,9.94,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,6,car_following,0.0,7.4,7.4,11.06,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,6,car_following,19.9,60.0,40.1,9.22,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,7,car_following,0.0,28.6,28.6,9.98,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,7,close_lead_caution,20.2,20.9,0.7,3.873,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,7,car_following,30.1,57.6,27.5,9.06,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,8,car_following,1.2,33.2,32.0,10.78,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,8,close_lead_caution,1.6,2.0,0.4,3.633,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,8,close_lead_caution,5.2,5.7,0.5,3.764,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,8,close_lead_caution,6.9,7.5,0.6,3.96,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,8,car_following,47.8,60.0,12.2,11.82,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,8,close_lead_caution,51.5,52.0,0.5,2.263,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,9,car_following,0.0,9.7,9.7,13.58,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,9,car_following,10.5,28.1,17.6,15.62,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,9,car_following,40.3,54.4,14.1,15.02,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,9,close_lead_caution,47.1,50.3,3.2,3.585,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,car_following,3.8,52.1,48.3,11.34,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,close_lead_caution,10.4,11.4,1.0,3.796,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,close_lead_caution,11.9,12.8,0.9,2.196,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,close_lead_caution,18.2,19.8,1.6,3.168,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,close_lead_caution,20.2,20.8,0.6,3.2,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,close_lead_caution,23.3,23.5,0.2,3.48,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,close_lead_caution,24.0,24.5,0.5,3.679,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,close_lead_caution,25.2,26.5,1.3,3.899,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-17-47,10,car_following,56.5,60.0,3.5,56.94,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,11,car_following,0.0,6.5,6.5,30.54,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,11,car_following,11.5,45.8,34.3,12.58,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,5,car_following,40.8,60.0,19.2,9.26,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,6,car_following,0.0,21.5,21.5,13.26,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,6,car_following,53.1,60.0,6.9,8.06,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,7,car_following,0.0,32.4,32.4,10.1,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,8,car_following,0.0,36.6,36.6,14.3,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,9,car_following,50.2,60.0,9.8,27.86,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,10,car_following,0.0,12.0,12.0,45.62,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,10,car_following,17.5,52.1,34.6,37.22,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,10,car_following,54.9,60.0,5.1,44.54,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,11,car_following,0.0,16.8,16.8,30.54,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,11,car_following,18.0,22.3,4.3,51.66,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-17-47,11,steering_rate_high,21.7,22.4,0.7,16.225,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,11,car_following,47.5,53.2,5.7,10.14,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,12,car_following,0.6,12.2,11.6,23.26,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,11,car_following,25.4,46.9,21.5,12.54,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,12,car_following,15.3,23.5,8.2,6.22,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,16.6,17.6,1.0,34.153,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,12,car_following,19.3,25.5,6.2,11.38,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,19.9,20.7,0.8,23.0,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,23.0,24.2,1.2,21.461,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,24.3,26.5,2.2,60.789,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,26.4,30.7,4.3,114.931,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,12,car_following,28.5,35.8,7.3,11.3,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,12,close_lead_caution,28.5,29.1,0.6,2.287,s (min TTC)
+b0c9d2329ad1606b,2018-08-17--14-17-47,12,car_following,29.1,54.8,25.7,10.34,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,32.9,33.6,0.7,16.389,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,38.9,40.0,1.1,32.028,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,12,car_following,45.0,60.0,15.0,11.42,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,12,close_lead_caution,47.6,49.4,1.8,3.482,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,57.3,58.6,1.3,20.461,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,12,steering_rate_high,59.0,59.7,0.7,18.539,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,13,car_following,0.0,13.4,13.4,11.74,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-17-47,13,car_following,0.0,14.0,14.0,10.26,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-17-47,13,steering_rate_high,2.3,3.8,1.5,62.325,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,13,close_lead_caution,8.4,9.4,1.0,3.72,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-17-47,13,steering_rate_high,9.8,10.6,0.8,18.158,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,13,steering_rate_high,24.4,25.1,0.7,16.522,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,13,steering_rate_high,26.6,27.7,1.1,29.058,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,13,car_following,27.0,49.3,22.3,11.66,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-17-47,13,close_lead_caution,27.4,28.7,1.3,3.223,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-17-47,13,steering_rate_high,32.3,33.3,1.0,24.725,deg/s
 b0c9d2329ad1606b,2018-08-17--14-17-47,13,steering_rate_high,52.1,53.1,1.0,31.95,deg/s
-b0c9d2329ad1606b,2018-08-17--14-17-47,13,hard_braking,54.3,57.3,3.0,3.58,m/s2 (decel)
+b0c9d2329ad1606b,2018-08-17--14-17-47,13,moderate_braking,54.3,57.3,3.0,3.58,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-17--14-17-47,13,steering_rate_high,55.3,60.0,4.7,207.519,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,hard_braking,0.0,1.9,1.9,5.012,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,3.4,4.4,1.0,24.8,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,4.9,6.4,1.5,28.489,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,6.4,7.4,1.0,25.089,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,7.4,8.4,1.0,23.717,deg/s
+b0c9d2329ad1606b,2018-08-17--14-55-39,1,car_following,14.3,31.2,16.9,6.34,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,1,close_lead_caution,24.5,26.7,2.2,3.506,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,moderate_braking,25.2,28.8,3.6,2.925,m/s2 (decel)
-b0c9d2329ad1606b,2018-08-17--14-55-39,1,car_following,26.7,30.0,3.3,6.78,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,28.3,32.4,4.1,271.442,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,32.2,34.0,1.8,68.95,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,33.9,35.7,1.8,36.597,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,moderate_braking,35.4,37.0,1.6,2.456,m/s2 (decel)
+b0c9d2329ad1606b,2018-08-17--14-55-39,1,car_following,38.0,41.9,3.9,5.54,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,38.1,39.5,1.4,39.044,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,39.6,40.3,0.7,16.55,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,40.1,40.9,0.8,16.725,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,43.2,44.3,1.1,29.575,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,44.5,45.5,1.0,39.725,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,1,car_following,45.9,50.8,4.9,19.5,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,1,car_following,45.9,50.6,4.7,19.98,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,47.8,48.6,0.8,20.606,deg/s
+b0c9d2329ad1606b,2018-08-17--14-55-39,1,car_following,51.0,60.0,9.0,5.3,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,1,close_lead_caution,52.1,54.0,1.9,3.087,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,steering_rate_high,52.2,53.5,1.3,22.956,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,1,car_following,54.1,58.1,4.0,5.3,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,1,close_lead_caution,55.7,56.3,0.6,3.18,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-55-39,1,moderate_braking,55.8,57.1,1.3,2.345,m/s2 (decel)
+b0c9d2329ad1606b,2018-08-17--14-55-39,2,car_following,0.0,3.6,3.6,10.14,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,0.4,2.2,1.8,29.494,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,2.7,4.0,1.3,40.2,deg/s
+b0c9d2329ad1606b,2018-08-17--14-55-39,2,close_lead_caution,3.3,3.6,0.3,3.073,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,4.8,6.2,1.4,43.475,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,6.0,6.9,0.9,20.225,deg/s
+b0c9d2329ad1606b,2018-08-17--14-55-39,2,car_following,13.4,23.4,10.0,7.94,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,14.0,15.4,1.4,39.356,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,2,car_following,14.9,19.7,4.8,10.3,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,15.2,17.6,2.4,49.217,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,18.0,19.3,1.3,32.114,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,20.5,21.7,1.2,40.35,deg/s
@@ -750,49 +497,40 @@ b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,55.8,57.0,1.2,49.911,
 b0c9d2329ad1606b,2018-08-17--14-55-39,2,steering_rate_high,57.0,58.9,1.9,78.356,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,0.4,1.4,1.0,25.717,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,1.6,2.5,0.9,26.725,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,7.4,20.3,12.9,7.46,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,9.0,19.0,10.0,7.46,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,9.9,10.9,1.0,22.444,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,14.8,15.7,0.9,22.8,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,16.1,17.0,0.9,21.4,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,19.6,20.6,1.0,32.625,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,21.3,36.4,15.1,7.7,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,20.6,24.9,4.3,7.54,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,27.9,31.9,4.0,7.58,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,32.0,32.7,0.7,19.628,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,40.9,44.9,4.0,11.42,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,39.6,44.1,4.5,10.34,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,42.2,43.8,1.6,34.125,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,43.7,44.7,1.0,33.133,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,51.8,55.4,3.6,8.66,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,3,car_following,52.3,60.1,7.8,8.66,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,53.1,54.0,0.9,23.067,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,54.4,55.5,1.1,38.4,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,3,steering_rate_high,58.6,59.5,0.9,18.925,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,4,car_following,0.0,22.3,22.3,7.94,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,4,car_following,0.0,32.5,32.5,7.94,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,4,steering_rate_high,23.1,26.1,3.0,31.575,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,4,steering_rate_high,25.9,27.0,1.1,36.05,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,4,car_following,26.2,32.7,6.5,10.86,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,4,steering_rate_high,29.4,30.3,0.9,22.444,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,4,steering_rate_high,32.3,33.0,0.7,17.125,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,4,car_following,36.1,60.0,23.9,27.86,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,5,car_following,0.0,24.0,24.0,12.18,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,5,close_lead_caution,5.7,6.5,0.8,3.693,s (min TTC)
-b0c9d2329ad1606b,2018-08-17--14-55-39,5,car_following,24.5,29.9,5.4,43.86,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,5,car_following,47.7,60.0,12.3,19.26,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,6,car_following,0.0,25.3,25.3,19.54,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,6,car_following,25.7,60.0,34.3,32.1,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,0.0,6.5,6.5,21.26,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,7.4,33.1,25.7,8.54,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,4,car_following,37.6,56.1,18.5,30.46,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,5,car_following,0.1,14.1,14.0,52.78,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,5,car_following,44.0,57.8,13.8,42.3,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,6,car_following,1.8,50.6,48.8,21.78,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,6,car_following,51.4,60.0,8.6,32.1,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,0.0,34.2,34.2,6.5,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,7,moderate_braking,17.8,21.6,3.8,2.61,m/s2 (decel)
 b0c9d2329ad1606b,2018-08-17--14-55-39,7,steering_rate_high,27.8,28.9,1.1,31.55,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,7,steering_rate_high,31.1,35.1,4.0,128.047,deg/s
+b0c9d2329ad1606b,2018-08-17--14-55-39,7,close_lead_caution,33.2,34.1,0.9,2.241,s (min TTC)
 b0c9d2329ad1606b,2018-08-17--14-55-39,7,steering_rate_high,35.0,37.1,2.1,63.206,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,35.1,38.1,3.0,17.06,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,41.4,47.0,5.6,6.5,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,48.0,51.9,3.9,8.94,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,56.1,60.0,3.9,19.14,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,8,car_following,0.0,3.2,3.2,17.46,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,8,car_following,3.9,10.4,6.5,13.34,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,7,car_following,35.3,41.9,6.6,8.58,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,8,car_following,14.1,60.0,45.9,7.9,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,8,steering_rate_high,17.1,18.1,1.0,29.333,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,8,car_following,19.3,60.0,40.7,12.42,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,9,car_following,0.0,13.1,13.1,13.18,m (min range)
+b0c9d2329ad1606b,2018-08-17--14-55-39,9,car_following,0.0,47.0,47.0,13.18,m (min range)
 b0c9d2329ad1606b,2018-08-17--14-55-39,9,steering_rate_high,9.9,10.6,0.7,27.3,deg/s
 b0c9d2329ad1606b,2018-08-17--14-55-39,9,steering_rate_high,14.0,15.0,1.0,24.075,deg/s
-b0c9d2329ad1606b,2018-08-17--14-55-39,9,car_following,21.1,43.7,22.6,22.02,m (min range)
-b0c9d2329ad1606b,2018-08-17--14-55-39,9,car_following,45.0,52.6,7.6,55.26,m (min range)

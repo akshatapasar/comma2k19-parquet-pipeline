@@ -1,5 +1,5 @@
 brake_flag_mps2=2.0
-brake_hard_mps2=3.0
+brake_hard_mps2=4.0
 brake_min_bins=3
 brake_tol_bins=2
 steer_rate_degps=15.0

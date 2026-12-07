@@ -2,4 +2,4 @@ signal,segments_total,segments_with_data,pct_segments_present,rows,median_hz,max
 can_speed,188,188,100.0,931815,82.9,0.035
 can_steering,188,188,100.0,931821,82.9,0.038
 can_radar,188,188,100.0,1388559,124.79,16.992
-pose,188,188,100.0,224783,20.0,0.05
+pose,188,188,100.0,224783,20.0,0.1
