@@ -61,10 +61,10 @@ def _make_segment(root: Path, seg_no: int, radar: bool = True, pose: bool = Fals
         for i, tr in enumerate(rt):
             if 10 <= tr < 14:  # moving lead
                 rows_t.append(T0 + tr)
-                rows_v.append([24.0, -15.0, 0.0, np.nan, np.nan, 528.0, 0.0])
+                rows_v.append([24.0, 0.0, -15.0, np.nan, np.nan, 528.0, 0.0])
             if 30 <= tr < 36:  # static object: closes at exactly ego speed
                 rows_t.append(T0 + tr)
-                rows_v.append([40.0, -v_ego[i], 0.0, np.nan, np.nan, 529.0, 0.0])
+                rows_v.append([40.0, 0.0, -v_ego[i], np.nan, np.nan, 529.0, 0.0])
         _save(pl / "CAN/radar/t", np.array(rows_t))
         _save(pl / "CAN/radar/value", np.array(rows_v))
 
@@ -115,7 +115,7 @@ def test_manifest_counts_and_vehicle(pipeline):
     con = connect(pipeline["pq"])
     got = {r[0]: r[1:] for r in con.sql(
         "SELECT segment, vehicle, chunk, n_can_speed, n_can_radar, n_pose FROM segments").fetchall()}
-    assert got[3][0] == "RAV4" and got[3][1] == 0
+    assert got[3][0] == "RAV4" and got[3][1] == 1
     assert got[3][2] == len(np.arange(0, 60, 1 / 83.0))
     assert got[3][3] > 0 and got[3][4] == 1200
     assert got[4][3] == 0 and got[4][4] == 0  # no radar, no pose
@@ -170,7 +170,7 @@ def test_report_flags_missing_signal_and_zero_cells(pipeline):
     assert (4, "can_radar") in missing and (3, "can_radar") not in missing
     tod = duckdb.sql(f"SELECT count(*) FROM read_csv('{res / 'coverage_vehicle_timeofday.csv'}') "
                      f"WHERE driving_hours = 0").fetchall()[0][0]
-    assert tod == 3  # 1 vehicle x 4 buckets = 4 cells; 3 have 0 hours
+    assert tod == 7  # 2 vehicles x 4 buckets = 8 cells; only one holds data
 
 
 def test_path_parsing():

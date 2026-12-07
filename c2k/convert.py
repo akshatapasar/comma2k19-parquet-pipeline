@@ -1,4 +1,4 @@
-﻿from __future__ import annotations
+from __future__ import annotations
 
 from concurrent.futures import ProcessPoolExecutor, as_completed
 from dataclasses import dataclass
@@ -14,18 +14,19 @@ import pyarrow.parquet as pq
 
 MANIFEST = "segments"
 
-DONGLE_VEHICLE: dict[str, str] = {"b0c9d2329ad1606b": "RAV4"}
+# From the comma2k19 README: chunks 1-2 are the RAV4, chunks 3-10 the Civic.
+DONGLE_VEHICLE: dict[str, str] = {
+    "b0c9d2329ad1606b": "RAV4",
+    "99c94dc769b5d96e": "Civic",
+}
 
+# global_pose holds: frame_gps_times (week, time-of-week), ECEF positions (m),
+# ECEF velocities (m/s) and quaternions (component order not documented upstream).
 POSE_COLUMNS: list[str] = [
-    "x",
-    "y",
-    "z",
-    "roll",
-    "pitch",
-    "yaw",
-    "vx",
-    "vy",
-    "vz",
+    "gps_week", "gps_tow_s",
+    "ecef_x_m", "ecef_y_m", "ecef_z_m",
+    "vel_x_mps", "vel_y_mps", "vel_z_mps",
+    "q0", "q1", "q2", "q3",
 ]
 
 
@@ -56,7 +57,8 @@ SPECS: tuple[SignalSpec, ...] = (
     SignalSpec(
         name="can_radar",
         files=("processed_log/CAN/radar/value", "processed_log/CAN/radar/lead_one", "can/radar/lead_one", "radar.npy"),
-        kept=("lead_dist_long_m", "rel_speed_mps", "lead_dist_lat_m"),
+        # Order must match the array columns: [forward dist, left dist, relative speed, ...]
+        kept=("lead_dist_long_m", "lead_dist_lat_m", "rel_speed_mps"),
         dtypes={
             "lead_dist_long_m": "DOUBLE",
             "rel_speed_mps": "DOUBLE",
@@ -207,7 +209,7 @@ def _build_time_and_signal(
         empty = {c: np.empty(0, dtype=np.float64) for c in ("t", "t_rel", *kept)}
         return empty, None, 0.0
 
-    raw = np.load(arr_path, allow_pickle=True)
+    raw = np.load(arr_path, allow_pickle=False)
     cols = _extract_columns(raw, kept)
     n = len(next(iter(cols.values()))) if kept else len(raw)
     if n == 0:
@@ -221,11 +223,13 @@ def _build_time_and_signal(
 
     t_path = _find_array_file(seg_dir, tuple(t_candidates))
     if t_path is not None and t_path != arr_path:
-        t_arr = np.asarray(np.load(t_path, allow_pickle=True), dtype=np.float64).ravel()
+        t_arr = np.asarray(np.load(t_path, allow_pickle=False), dtype=np.float64).ravel()
         if len(t_arr) != n:
             raise ValueError(f"unexpected shape: signal rows ({n}) != timestamp rows ({len(t_arr)})")
     else:
-        t_arr = np.arange(n, dtype=np.float64) / default_hz
+        raise ValueError(
+            f"no timestamp array found for {arr_path.name}; refusing to invent one"
+        )
 
     t0 = float(t_arr[0])
     base_t0 = ref_t0 if ref_t0 is not None else t0
@@ -252,6 +256,44 @@ def _write_single_partition(
     pq.write_table(table, target_dir / "data.parquet", compression="zstd")
 
 
+def _chunk_of(path: Path) -> int:
+    """Chunk number from a ``Chunk_<n>`` ancestor folder, or -1 if there is none."""
+    for part in reversed(Path(path).parts):
+        m = _CHUNK_RE.match(part)
+        if m:
+            return int(m.group(1))
+    return -1
+
+
+def _source_label(path: Path) -> str:
+    """Portable provenance (no drive letters or user names in published data)."""
+    return "/".join(Path(path).parts[-3:])
+
+
+def _load_pose(seg_dir: Path, ref_t0: float | None):
+    """Read global_pose with its real per-frame timestamps; None if absent."""
+    gp = seg_dir / "global_pose"
+    names = ("frame_times", "frame_gps_times", "frame_positions",
+             "frame_velocities", "frame_orientations")
+    paths = [_find_array_file(gp, (n,)) for n in names]
+    if any(p is None for p in paths):
+        return None
+    times, gps, pos, vel, ori = (
+        np.asarray(np.load(p, allow_pickle=False), dtype=np.float64) for p in paths
+    )
+    times = times.ravel()
+    n = len(times)
+    if not (n and gps.shape == (n, 2) and pos.shape == (n, 3)
+            and vel.shape == (n, 3) and ori.shape == (n, 4)):
+        raise ValueError(f"unexpected shape: global_pose arrays disagree for {n} frame times")
+    stacked = np.column_stack([gps, pos, vel, ori])
+    base = ref_t0 if ref_t0 is not None else float(times[0])
+    cols: dict[str, Any] = {"t": times, "t_rel": times - base}
+    for i, name in enumerate(POSE_COLUMNS):
+        cols[name] = stacked[:, i]
+    return cols, float(times[0])
+
+
 def _convert_one(task: SegmentTask, out_root: Path, force: bool) -> str:
     manifest_file = (
         out_root
@@ -266,12 +308,12 @@ def _convert_one(task: SegmentTask, out_root: Path, force: bool) -> str:
 
     row_counts: dict[str, int] = {}
     t0_candidates: list[float] = []
-    max_duration = 0.0
+    durations: dict[str, float] = {}
 
     speed_t_file = _find_array_file(task.src_dir, ("processed_log/CAN/speed/t",))
     ref_t0: float | None = None
     if speed_t_file is not None:
-        st_arr = np.asarray(np.load(speed_t_file, allow_pickle=True), dtype=np.float64).ravel()
+        st_arr = np.asarray(np.load(speed_t_file, allow_pickle=False), dtype=np.float64).ravel()
         if st_arr.size > 0:
             ref_t0 = float(st_arr[0])
 
@@ -286,32 +328,27 @@ def _convert_one(task: SegmentTask, out_root: Path, force: bool) -> str:
         row_counts[spec.name] = n_rows
         if t0 is not None:
             t0_candidates.append(t0)
-        if dur > max_duration:
-            max_duration = dur
+        durations[spec.name] = dur
         if n_rows > 0:
             _write_single_partition(out_root, spec.name, task, data)
 
-    pose_data, pose_t0, pose_dur = _build_time_and_signal(
-        task.src_dir,
-        ("global_pose/frame_positions", "pose/position", "pose.npy"),
-        tuple(POSE_COLUMNS),
-        default_hz=20.0,
-        allow_speed_t_fallback=False,
-        ref_t0=ref_t0,
-    )
-    pose_rows = len(pose_data["t_rel"])
-    row_counts["pose"] = pose_rows
-    if pose_t0 is not None:
+    pose = _load_pose(task.src_dir, ref_t0)
+    pose_rows = 0
+    if pose is not None:
+        pose_data, pose_t0 = pose
+        pose_rows = len(pose_data["t_rel"])
         t0_candidates.append(pose_t0)
-    if pose_dur > max_duration:
-        max_duration = pose_dur
-    if pose_rows > 0:
-        _write_single_partition(out_root, "pose", task, pose_data)
+        if pose_rows > 0:
+            _write_single_partition(out_root, "pose", task, pose_data)
+    row_counts["pose"] = pose_rows
+
+    # Duration comes from the CAN speed clock, never from a derived time axis.
+    max_duration = durations.get("can_speed") or max(durations.values(), default=0.0)
 
     manifest_cols: dict[str, Any] = {
-        "chunk": [task.segment // 10],
+        "chunk": [_chunk_of(task.src_dir)],
         "vehicle": [DONGLE_VEHICLE.get(task.dongle_id, "unknown")],
-        "source": [str(task.src_dir)],
+        "source": [_source_label(task.src_dir)],
         "t0": [min(t0_candidates) if t0_candidates else 0.0],
         "duration_s": [max_duration if max_duration > 0 else 60.0],
     }
