@@ -1,6 +1,6 @@
 # comma2k19 coverage and gap report
 
-**Scope:** 1 segment(s), 0.0167 driving hours, 1 route(s), 1 vehicle(s), route dates 2018-08-02 to 2018-08-02.
+**Scope:** 188 segment(s), 3.122 driving hours, 21 route(s), 1 vehicle(s), route dates 2018-07-27 to 2018-08-17.
 
 Cells with 0 are real gaps in *this* conversion, not necessarily in the full dataset.
 
@@ -10,48 +10,31 @@ Clock hour is derived from the route name (route start plus segment offset); ups
 
 | vehicle | route_clock_hours | segments | driving_hours |
 |---|---|---|---|
-| Civic | 00-06 | 0 | 0 |
-| Civic | 06-12 | 0 | 0 |
-| Civic | 12-18 | 0 | 0 |
-| Civic | 18-24 | 0 | 0 |
 | RAV4 | 00-06 | 0 | 0 |
-| RAV4 | 06-12 | 1 | 0.0167 |
-| RAV4 | 12-18 | 0 | 0 |
-| RAV4 | 18-24 | 0 | 0 |
+| RAV4 | 06-12 | 77 | 1.2832 |
+| RAV4 | 12-18 | 69 | 1.1389 |
+| RAV4 | 18-24 | 42 | 0.6999 |
 
 ## Driving hours by vehicle and speed band
 
 | vehicle | speed_kmh | driving_hours |
 |---|---|---|
-| Civic | <30 | 0 |
-| Civic | 30-60 | 0 |
-| Civic | 60-90 | 0 |
-| Civic | 90-120 | 0 |
-| Civic | >=120 | 0 |
-| RAV4 | <30 | 0.0001 |
-| RAV4 | 30-60 | 0.0054 |
-| RAV4 | 60-90 | 0.0112 |
-| RAV4 | 90-120 | 0 |
-| RAV4 | >=120 | 0 |
+| RAV4 | <30 | 0.4791 |
+| RAV4 | 30-60 | 0.318 |
+| RAV4 | 60-90 | 0.4213 |
+| RAV4 | 90-120 | 1.8099 |
+| RAV4 | >=120 | 0.0946 |
 
 ## Tagged events per driving hour
 
-> Warning: under one hour of driving in total, so per-hour rates below are not statistically meaningful. Use the raw event counts.
-
 | vehicle | event_type | events | driving_hours | events_per_hour |
 |---|---|---|---|---|
-| Civic | moderate_braking | 0 | 0 | – |
-| Civic | hard_braking | 0 | 0 | – |
-| Civic | steering_rate_high | 0 | 0 | – |
-| Civic | close_lead_caution | 0 | 0 | – |
-| Civic | close_lead_critical | 0 | 0 | – |
-| Civic | car_following | 0 | 0 | – |
-| RAV4 | moderate_braking | 1 | 0.0167 | 59.97 |
-| RAV4 | hard_braking | 0 | 0.0167 | 0 |
-| RAV4 | steering_rate_high | 0 | 0.0167 | 0 |
-| RAV4 | close_lead_caution | 0 | 0.0167 | 0 |
-| RAV4 | close_lead_critical | 0 | 0.0167 | 0 |
-| RAV4 | car_following | 2 | 0.0167 | 119.94 |
+| RAV4 | moderate_braking | 27 | 3.122 | 8.65 |
+| RAV4 | hard_braking | 4 | 3.122 | 1.28 |
+| RAV4 | steering_rate_high | 239 | 3.122 | 76.55 |
+| RAV4 | close_lead_caution | 179 | 3.122 | 57.34 |
+| RAV4 | close_lead_critical | 0 | 3.122 | 0 |
+| RAV4 | car_following | 348 | 3.122 | 111.47 |
 
 ## Signal health
 
@@ -59,15 +42,10 @@ Clock hour is derived from the route name (route start plus segment offset); ups
 
 | signal | segments_total | segments_with_data | pct_segments_present | rows | median_hz | max_gap_s |
 |---|---|---|---|---|---|---|
-| can_speed | 1 | 1 | 100 | 4974 | 82.9 | 0.026 |
-| can_steering | 1 | 1 | 100 | 4974 | 82.9 | 0.029 |
-| can_wheel_speed | 1 | 1 | 100 | 4974 | 82.9 | 0.026 |
-| can_radar | 1 | 1 | 100 | 10100 | 168.45 | 0.051 |
-| imu_accel | 1 | 1 | 100 | 6256 | 104.26 | 0.01 |
-| imu_gyro | 1 | 1 | 100 | 6256 | 104.26 | 0.01 |
-| gnss_ublox | 1 | 1 | 100 | 579 | 9.68 | 0.197 |
-| gnss_qcom | 1 | 1 | 100 | 30 | 0.5 | 2.029 |
-| pose | 1 | 1 | 100 | 1200 | 20 | 0.051 |
+| can_speed | 188 | 188 | 100 | 931815 | 82.9 | 0.035 |
+| can_steering | 188 | 188 | 100 | 931821 | 82.9 | 0.038 |
+| can_radar | 188 | 188 | 100 | 1388559 | 124.79 | 16.992 |
+| pose | 188 | 188 | 100 | 224783 | 20 | 0.05 |
 
 ## Segments missing a signal
 
